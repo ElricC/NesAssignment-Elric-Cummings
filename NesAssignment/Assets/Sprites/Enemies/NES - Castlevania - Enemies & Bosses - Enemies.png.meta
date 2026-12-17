@@ -1,0 +1,5839 @@
+fileFormatVersion: 2
+guid: 64e60635ff6d9a948bc529e49601b0bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2701307115229223283
+    second: NES - Castlevania - Enemies & Bosses - Enemies_0
+  - first:
+      213: -1046450019094809651
+    second: NES - Castlevania - Enemies & Bosses - Enemies_1
+  - first:
+      213: -1276256594704263900
+    second: NES - Castlevania - Enemies & Bosses - Enemies_2
+  - first:
+      213: 8661478139499709535
+    second: NES - Castlevania - Enemies & Bosses - Enemies_3
+  - first:
+      213: 3701929912537163827
+    second: NES - Castlevania - Enemies & Bosses - Enemies_4
+  - first:
+      213: -5297361184082667546
+    second: NES - Castlevania - Enemies & Bosses - Enemies_5
+  - first:
+      213: -6810648143027882656
+    second: NES - Castlevania - Enemies & Bosses - Enemies_6
+  - first:
+      213: -2287041926748446703
+    second: NES - Castlevania - Enemies & Bosses - Enemies_7
+  - first:
+      213: -8221273987424369209
+    second: NES - Castlevania - Enemies & Bosses - Enemies_8
+  - first:
+      213: -5299647200625157160
+    second: NES - Castlevania - Enemies & Bosses - Enemies_9
+  - first:
+      213: 2067520115789580444
+    second: NES - Castlevania - Enemies & Bosses - Enemies_10
+  - first:
+      213: -566195784759612414
+    second: NES - Castlevania - Enemies & Bosses - Enemies_11
+  - first:
+      213: -478400222946548213
+    second: NES - Castlevania - Enemies & Bosses - Enemies_12
+  - first:
+      213: 4839581143815926780
+    second: NES - Castlevania - Enemies & Bosses - Enemies_13
+  - first:
+      213: -6536710374492383767
+    second: NES - Castlevania - Enemies & Bosses - Enemies_14
+  - first:
+      213: -2926472809157304660
+    second: NES - Castlevania - Enemies & Bosses - Enemies_15
+  - first:
+      213: -945324401890828001
+    second: NES - Castlevania - Enemies & Bosses - Enemies_16
+  - first:
+      213: -6902427224337898429
+    second: NES - Castlevania - Enemies & Bosses - Enemies_17
+  - first:
+      213: -2961408471748568081
+    second: NES - Castlevania - Enemies & Bosses - Enemies_18
+  - first:
+      213: -4858257551212297945
+    second: NES - Castlevania - Enemies & Bosses - Enemies_19
+  - first:
+      213: 1833240119266224467
+    second: NES - Castlevania - Enemies & Bosses - Enemies_20
+  - first:
+      213: 2176283470483946805
+    second: NES - Castlevania - Enemies & Bosses - Enemies_21
+  - first:
+      213: -6481294317059445780
+    second: NES - Castlevania - Enemies & Bosses - Enemies_22
+  - first:
+      213: -3627801583996703050
+    second: NES - Castlevania - Enemies & Bosses - Enemies_23
+  - first:
+      213: 4234279992404484250
+    second: NES - Castlevania - Enemies & Bosses - Enemies_24
+  - first:
+      213: 23644576565433250
+    second: NES - Castlevania - Enemies & Bosses - Enemies_25
+  - first:
+      213: 3843643768431057761
+    second: NES - Castlevania - Enemies & Bosses - Enemies_26
+  - first:
+      213: -3871508226560092719
+    second: NES - Castlevania - Enemies & Bosses - Enemies_27
+  - first:
+      213: -3675690128343163053
+    second: NES - Castlevania - Enemies & Bosses - Enemies_28
+  - first:
+      213: 8446810095438489117
+    second: NES - Castlevania - Enemies & Bosses - Enemies_29
+  - first:
+      213: -1425099286260471108
+    second: NES - Castlevania - Enemies & Bosses - Enemies_30
+  - first:
+      213: -9063726243971527821
+    second: NES - Castlevania - Enemies & Bosses - Enemies_31
+  - first:
+      213: -5236480530765762746
+    second: NES - Castlevania - Enemies & Bosses - Enemies_32
+  - first:
+      213: 5119135371533799533
+    second: NES - Castlevania - Enemies & Bosses - Enemies_33
+  - first:
+      213: 3910753950369169300
+    second: NES - Castlevania - Enemies & Bosses - Enemies_34
+  - first:
+      213: 4478692807507194429
+    second: NES - Castlevania - Enemies & Bosses - Enemies_35
+  - first:
+      213: 3065815373253643978
+    second: NES - Castlevania - Enemies & Bosses - Enemies_36
+  - first:
+      213: 4651362528295560797
+    second: NES - Castlevania - Enemies & Bosses - Enemies_37
+  - first:
+      213: -7925063651582328138
+    second: NES - Castlevania - Enemies & Bosses - Enemies_38
+  - first:
+      213: -4357021310207183034
+    second: NES - Castlevania - Enemies & Bosses - Enemies_39
+  - first:
+      213: 2649215265934099312
+    second: NES - Castlevania - Enemies & Bosses - Enemies_40
+  - first:
+      213: 6449383249936644161
+    second: NES - Castlevania - Enemies & Bosses - Enemies_41
+  - first:
+      213: 1678110517543449058
+    second: NES - Castlevania - Enemies & Bosses - Enemies_42
+  - first:
+      213: -2638998033349058416
+    second: NES - Castlevania - Enemies & Bosses - Enemies_43
+  - first:
+      213: -4753533277317168659
+    second: NES - Castlevania - Enemies & Bosses - Enemies_44
+  - first:
+      213: -3409620666452750694
+    second: NES - Castlevania - Enemies & Bosses - Enemies_45
+  - first:
+      213: 8671197348735152998
+    second: NES - Castlevania - Enemies & Bosses - Enemies_46
+  - first:
+      213: 4841878786860115565
+    second: NES - Castlevania - Enemies & Bosses - Enemies_47
+  - first:
+      213: 8468800582168682057
+    second: NES - Castlevania - Enemies & Bosses - Enemies_48
+  - first:
+      213: -1430335142068031269
+    second: NES - Castlevania - Enemies & Bosses - Enemies_49
+  - first:
+      213: -3661548872910780755
+    second: NES - Castlevania - Enemies & Bosses - Enemies_50
+  - first:
+      213: 8119043697542014227
+    second: NES - Castlevania - Enemies & Bosses - Enemies_51
+  - first:
+      213: 2152926650580369488
+    second: NES - Castlevania - Enemies & Bosses - Enemies_52
+  - first:
+      213: -8044576277759043295
+    second: NES - Castlevania - Enemies & Bosses - Enemies_53
+  - first:
+      213: -8476921869683466295
+    second: NES - Castlevania - Enemies & Bosses - Enemies_54
+  - first:
+      213: -5927663521721216700
+    second: NES - Castlevania - Enemies & Bosses - Enemies_55
+  - first:
+      213: 5493021950969058266
+    second: NES - Castlevania - Enemies & Bosses - Enemies_56
+  - first:
+      213: 5901459102689155313
+    second: NES - Castlevania - Enemies & Bosses - Enemies_57
+  - first:
+      213: 6173126069906371656
+    second: NES - Castlevania - Enemies & Bosses - Enemies_58
+  - first:
+      213: 1684050096000826646
+    second: NES - Castlevania - Enemies & Bosses - Enemies_59
+  - first:
+      213: 8319698100465207500
+    second: NES - Castlevania - Enemies & Bosses - Enemies_60
+  - first:
+      213: -1715323261042531228
+    second: NES - Castlevania - Enemies & Bosses - Enemies_61
+  - first:
+      213: -887238100897799045
+    second: NES - Castlevania - Enemies & Bosses - Enemies_62
+  - first:
+      213: -5897637809300796016
+    second: NES - Castlevania - Enemies & Bosses - Enemies_63
+  - first:
+      213: -4432592292021864149
+    second: NES - Castlevania - Enemies & Bosses - Enemies_64
+  - first:
+      213: -6383818044082451891
+    second: NES - Castlevania - Enemies & Bosses - Enemies_65
+  - first:
+      213: 524082669638335844
+    second: NES - Castlevania - Enemies & Bosses - Enemies_66
+  - first:
+      213: 4310934165081977041
+    second: NES - Castlevania - Enemies & Bosses - Enemies_67
+  - first:
+      213: 2352257605056621352
+    second: NES - Castlevania - Enemies & Bosses - Enemies_68
+  - first:
+      213: -4757927048027082586
+    second: NES - Castlevania - Enemies & Bosses - Enemies_69
+  - first:
+      213: 1406507063122678493
+    second: NES - Castlevania - Enemies & Bosses - Enemies_70
+  - first:
+      213: 7070198081626592602
+    second: NES - Castlevania - Enemies & Bosses - Enemies_71
+  - first:
+      213: 529910758010476590
+    second: NES - Castlevania - Enemies & Bosses - Enemies_72
+  - first:
+      213: -8121280626224808109
+    second: NES - Castlevania - Enemies & Bosses - Enemies_73
+  - first:
+      213: -3125435197027210351
+    second: NES - Castlevania - Enemies & Bosses - Enemies_74
+  - first:
+      213: 389344782690028658
+    second: NES - Castlevania - Enemies & Bosses - Enemies_75
+  - first:
+      213: 7427971737540747412
+    second: NES - Castlevania - Enemies & Bosses - Enemies_76
+  - first:
+      213: 6929483838612988942
+    second: NES - Castlevania - Enemies & Bosses - Enemies_77
+  - first:
+      213: 8057787724980390570
+    second: NES - Castlevania - Enemies & Bosses - Enemies_78
+  - first:
+      213: 9043170407921266472
+    second: NES - Castlevania - Enemies & Bosses - Enemies_79
+  - first:
+      213: 3429278669903878756
+    second: NES - Castlevania - Enemies & Bosses - Enemies_80
+  - first:
+      213: -3048132740219253117
+    second: NES - Castlevania - Enemies & Bosses - Enemies_81
+  - first:
+      213: -5401391151942352807
+    second: NES - Castlevania - Enemies & Bosses - Enemies_82
+  - first:
+      213: 3713558245130287512
+    second: NES - Castlevania - Enemies & Bosses - Enemies_83
+  - first:
+      213: 5147436564773752822
+    second: NES - Castlevania - Enemies & Bosses - Enemies_84
+  - first:
+      213: 5209552235984169870
+    second: NES - Castlevania - Enemies & Bosses - Enemies_85
+  - first:
+      213: 8047080993217752479
+    second: NES - Castlevania - Enemies & Bosses - Enemies_86
+  - first:
+      213: -1266650691545244781
+    second: NES - Castlevania - Enemies & Bosses - Enemies_87
+  - first:
+      213: 7341070822557979123
+    second: NES - Castlevania - Enemies & Bosses - Enemies_88
+  - first:
+      213: 5120372564989782957
+    second: NES - Castlevania - Enemies & Bosses - Enemies_89
+  - first:
+      213: 5192729587041325180
+    second: NES - Castlevania - Enemies & Bosses - Enemies_90
+  - first:
+      213: -7072820232982405031
+    second: NES - Castlevania - Enemies & Bosses - Enemies_91
+  - first:
+      213: 3369659523788035459
+    second: NES - Castlevania - Enemies & Bosses - Enemies_92
+  - first:
+      213: -5340464642465091230
+    second: NES - Castlevania - Enemies & Bosses - Enemies_93
+  - first:
+      213: -1852613689643997664
+    second: NES - Castlevania - Enemies & Bosses - Enemies_94
+  - first:
+      213: 4331351996032322057
+    second: NES - Castlevania - Enemies & Bosses - Enemies_95
+  - first:
+      213: 6531198751041968142
+    second: NES - Castlevania - Enemies & Bosses - Enemies_96
+  - first:
+      213: -4284077940202082222
+    second: NES - Castlevania - Enemies & Bosses - Enemies_97
+  - first:
+      213: -2908498342368412520
+    second: NES - Castlevania - Enemies & Bosses - Enemies_98
+  - first:
+      213: -8582479942676838819
+    second: NES - Castlevania - Enemies & Bosses - Enemies_99
+  - first:
+      213: 2166518878627150777
+    second: NES - Castlevania - Enemies & Bosses - Enemies_100
+  - first:
+      213: -2066698051407418273
+    second: NES - Castlevania - Enemies & Bosses - Enemies_101
+  - first:
+      213: -9013073677320114743
+    second: NES - Castlevania - Enemies & Bosses - Enemies_102
+  - first:
+      213: -3844779038313174132
+    second: NES - Castlevania - Enemies & Bosses - Enemies_103
+  - first:
+      213: -6079321280927376116
+    second: NES - Castlevania - Enemies & Bosses - Enemies_104
+  - first:
+      213: 6137706824390970536
+    second: NES - Castlevania - Enemies & Bosses - Enemies_105
+  - first:
+      213: -9059087313595020782
+    second: NES - Castlevania - Enemies & Bosses - Enemies_106
+  - first:
+      213: 3531070542615672025
+    second: NES - Castlevania - Enemies & Bosses - Enemies_107
+  - first:
+      213: 3590808545329689345
+    second: NES - Castlevania - Enemies & Bosses - Enemies_108
+  - first:
+      213: -52401189545534890
+    second: NES - Castlevania - Enemies & Bosses - Enemies_109
+  - first:
+      213: 1462199193720629661
+    second: NES - Castlevania - Enemies & Bosses - Enemies_110
+  - first:
+      213: -7723577948887604672
+    second: NES - Castlevania - Enemies & Bosses - Enemies_111
+  - first:
+      213: 3700636251439185497
+    second: NES - Castlevania - Enemies & Bosses - Enemies_112
+  - first:
+      213: 5905060588101646109
+    second: NES - Castlevania - Enemies & Bosses - Enemies_113
+  - first:
+      213: -9021697192366556005
+    second: NES - Castlevania - Enemies & Bosses - Enemies_114
+  - first:
+      213: 307814764029604522
+    second: NES - Castlevania - Enemies & Bosses - Enemies_115
+  - first:
+      213: -8419765685403666248
+    second: NES - Castlevania - Enemies & Bosses - Enemies_116
+  - first:
+      213: -1857387371552733264
+    second: NES - Castlevania - Enemies & Bosses - Enemies_117
+  - first:
+      213: 6139015624659722166
+    second: NES - Castlevania - Enemies & Bosses - Enemies_118
+  - first:
+      213: 2078235893712013750
+    second: NES - Castlevania - Enemies & Bosses - Enemies_119
+  - first:
+      213: 7508998120891803364
+    second: NES - Castlevania - Enemies & Bosses - Enemies_120
+  - first:
+      213: 7734543349732479594
+    second: NES - Castlevania - Enemies & Bosses - Enemies_121
+  - first:
+      213: -4961744130475677628
+    second: NES - Castlevania - Enemies & Bosses - Enemies_122
+  - first:
+      213: 8128745348820049508
+    second: NES - Castlevania - Enemies & Bosses - Enemies_123
+  - first:
+      213: -677980732468590090
+    second: NES - Castlevania - Enemies & Bosses - Enemies_124
+  - first:
+      213: 7196473259805706665
+    second: NES - Castlevania - Enemies & Bosses - Enemies_125
+  - first:
+      213: 3097030926222155061
+    second: NES - Castlevania - Enemies & Bosses - Enemies_126
+  - first:
+      213: 5713636573255480540
+    second: NES - Castlevania - Enemies & Bosses - Enemies_127
+  - first:
+      213: 6217669193110599996
+    second: NES - Castlevania - Enemies & Bosses - Enemies_128
+  - first:
+      213: 8293947475419265660
+    second: NES - Castlevania - Enemies & Bosses - Enemies_129
+  - first:
+      213: 2796135152736233081
+    second: NES - Castlevania - Enemies & Bosses - Enemies_130
+  - first:
+      213: -8122952424546346838
+    second: NES - Castlevania - Enemies & Bosses - Enemies_131
+  - first:
+      213: 8179961717148583543
+    second: NES - Castlevania - Enemies & Bosses - Enemies_132
+  - first:
+      213: 2610426684384094855
+    second: NES - Castlevania - Enemies & Bosses - Enemies_133
+  - first:
+      213: 61322699361077896
+    second: NES - Castlevania - Enemies & Bosses - Enemies_134
+  - first:
+      213: 6705180497532133364
+    second: NES - Castlevania - Enemies & Bosses - Enemies_135
+  - first:
+      213: 4009642629424915814
+    second: NES - Castlevania - Enemies & Bosses - Enemies_136
+  - first:
+      213: -1615381006035204628
+    second: NES - Castlevania - Enemies & Bosses - Enemies_137
+  - first:
+      213: -8211198916174491378
+    second: NES - Castlevania - Enemies & Bosses - Enemies_138
+  - first:
+      213: -1602752332136232232
+    second: NES - Castlevania - Enemies & Bosses - Enemies_139
+  - first:
+      213: -3984546557836186399
+    second: NES - Castlevania - Enemies & Bosses - Enemies_140
+  - first:
+      213: -764792562520977554
+    second: NES - Castlevania - Enemies & Bosses - Enemies_141
+  - first:
+      213: -3226792188736770099
+    second: NES - Castlevania - Enemies & Bosses - Enemies_142
+  - first:
+      213: 7336556459186223098
+    second: NES - Castlevania - Enemies & Bosses - Enemies_143
+  - first:
+      213: 3621255848046589762
+    second: NES - Castlevania - Enemies & Bosses - Enemies_144
+  - first:
+      213: 7172789448444159468
+    second: NES - Castlevania - Enemies & Bosses - Enemies_145
+  - first:
+      213: 5402464051580366908
+    second: NES - Castlevania - Enemies & Bosses - Enemies_146
+  - first:
+      213: -1519443866522534292
+    second: NES - Castlevania - Enemies & Bosses - Enemies_147
+  - first:
+      213: 3050741433092069269
+    second: NES - Castlevania - Enemies & Bosses - Enemies_148
+  - first:
+      213: 3723662683118429210
+    second: NES - Castlevania - Enemies & Bosses - Enemies_149
+  - first:
+      213: 5603192894599225780
+    second: NES - Castlevania - Enemies & Bosses - Enemies_150
+  - first:
+      213: 2022410294878596946
+    second: NES - Castlevania - Enemies & Bosses - Enemies_151
+  - first:
+      213: -6871340217446903179
+    second: NES - Castlevania - Enemies & Bosses - Enemies_152
+  - first:
+      213: 1975750561552024908
+    second: NES - Castlevania - Enemies & Bosses - Enemies_153
+  - first:
+      213: 3939201783004622364
+    second: NES - Castlevania - Enemies & Bosses - Enemies_154
+  - first:
+      213: 1260591221537090367
+    second: NES - Castlevania - Enemies & Bosses - Enemies_155
+  - first:
+      213: -5194802478658158270
+    second: NES - Castlevania - Enemies & Bosses - Enemies_156
+  - first:
+      213: 17767779261910278
+    second: NES - Castlevania - Enemies & Bosses - Enemies_157
+  - first:
+      213: 3035685948005074937
+    second: NES - Castlevania - Enemies & Bosses - Enemies_158
+  - first:
+      213: 8785038463044525815
+    second: NES - Castlevania - Enemies & Bosses - Enemies_159
+  - first:
+      213: 4578652968420943660
+    second: NES - Castlevania - Enemies & Bosses - Enemies_160
+  - first:
+      213: 5816878069296123018
+    second: NES - Castlevania - Enemies & Bosses - Enemies_161
+  - first:
+      213: 498277573486861714
+    second: NES - Castlevania - Enemies & Bosses - Enemies_162
+  - first:
+      213: 671126067166765813
+    second: NES - Castlevania - Enemies & Bosses - Enemies_163
+  - first:
+      213: 1965558871955080710
+    second: NES - Castlevania - Enemies & Bosses - Enemies_164
+  - first:
+      213: 3692828779253303073
+    second: NES - Castlevania - Enemies & Bosses - Enemies_165
+  - first:
+      213: -6272339420238189288
+    second: NES - Castlevania - Enemies & Bosses - Enemies_166
+  - first:
+      213: -6183542468199893840
+    second: NES - Castlevania - Enemies & Bosses - Enemies_167
+  - first:
+      213: -4608111556625222357
+    second: NES - Castlevania - Enemies & Bosses - Enemies_168
+  - first:
+      213: 8236455243820681667
+    second: NES - Castlevania - Enemies & Bosses - Enemies_169
+  - first:
+      213: 3495324214870192694
+    second: NES - Castlevania - Enemies & Bosses - Enemies_170
+  - first:
+      213: 8108526068685021333
+    second: NES - Castlevania - Enemies & Bosses - Enemies_171
+  - first:
+      213: -9006784152927172104
+    second: NES - Castlevania - Enemies & Bosses - Enemies_172
+  - first:
+      213: -1628967151673771243
+    second: NES - Castlevania - Enemies & Bosses - Enemies_173
+  - first:
+      213: -8477931588888632709
+    second: NES - Castlevania - Enemies & Bosses - Enemies_174
+  - first:
+      213: -24991580867029819
+    second: NES - Castlevania - Enemies & Bosses - Enemies_175
+  - first:
+      213: 2855652487064482527
+    second: NES - Castlevania - Enemies & Bosses - Enemies_176
+  - first:
+      213: 4730301966761316068
+    second: NES - Castlevania - Enemies & Bosses - Enemies_177
+  - first:
+      213: 2283528534580869139
+    second: NES - Castlevania - Enemies & Bosses - Enemies_178
+  - first:
+      213: 5293578556080254962
+    second: NES - Castlevania - Enemies & Bosses - Enemies_179
+  - first:
+      213: -4198333889916090614
+    second: NES - Castlevania - Enemies & Bosses - Enemies_180
+  - first:
+      213: 1051310570262573804
+    second: NES - Castlevania - Enemies & Bosses - Enemies_181
+  - first:
+      213: -3796012345286048464
+    second: NES - Castlevania - Enemies & Bosses - Enemies_182
+  - first:
+      213: -6485221552053226730
+    second: NES - Castlevania - Enemies & Bosses - Enemies_183
+  - first:
+      213: 7285586753755183634
+    second: NES - Castlevania - Enemies & Bosses - Enemies_184
+  - first:
+      213: -3359764237558514510
+    second: NES - Castlevania - Enemies & Bosses - Enemies_185
+  - first:
+      213: 1196661464260635755
+    second: NES - Castlevania - Enemies & Bosses - Enemies_186
+  - first:
+      213: 5451013652733928804
+    second: NES - Castlevania - Enemies & Bosses - Enemies_187
+  - first:
+      213: 3381977780418584693
+    second: NES - Castlevania - Enemies & Bosses - Enemies_188
+  - first:
+      213: -123881030153019256
+    second: NES - Castlevania - Enemies & Bosses - Enemies_189
+  - first:
+      213: 7577976087537672700
+    second: NES - Castlevania - Enemies & Bosses - Enemies_190
+  - first:
+      213: 3173787228999765413
+    second: NES - Castlevania - Enemies & Bosses - Enemies_191
+  - first:
+      213: -8484553062734188782
+    second: NES - Castlevania - Enemies & Bosses - Enemies_192
+  - first:
+      213: -3208842755021828614
+    second: NES - Castlevania - Enemies & Bosses - Enemies_193
+  - first:
+      213: -2020527127737334853
+    second: NES - Castlevania - Enemies & Bosses - Enemies_194
+  - first:
+      213: -7654095543886120738
+    second: NES - Castlevania - Enemies & Bosses - Enemies_195
+  - first:
+      213: 3599027834892962738
+    second: NES - Castlevania - Enemies & Bosses - Enemies_196
+  - first:
+      213: 4484125706411046503
+    second: NES - Castlevania - Enemies & Bosses - Enemies_197
+  - first:
+      213: 837433961168792365
+    second: NES - Castlevania - Enemies & Bosses - Enemies_198
+  - first:
+      213: -9050053493159162358
+    second: NES - Castlevania - Enemies & Bosses - Enemies_199
+  - first:
+      213: -5038010107370740700
+    second: NES - Castlevania - Enemies & Bosses - Enemies_200
+  - first:
+      213: 6902990922088137893
+    second: NES - Castlevania - Enemies & Bosses - Enemies_201
+  - first:
+      213: -4148425455935423665
+    second: NES - Castlevania - Enemies & Bosses - Enemies_202
+  - first:
+      213: -7176727130655703811
+    second: NES - Castlevania - Enemies & Bosses - Enemies_203
+  - first:
+      213: -73758052254571679
+    second: NES - Castlevania - Enemies & Bosses - Enemies_204
+  - first:
+      213: 1319033851731419020
+    second: NES - Castlevania - Enemies & Bosses - Enemies_205
+  - first:
+      213: -3806749117962836132
+    second: NES - Castlevania - Enemies & Bosses - Enemies_206
+  - first:
+      213: 6039890793259533872
+    second: NES - Castlevania - Enemies & Bosses - Enemies_207
+  - first:
+      213: -7727080845522055571
+    second: NES - Castlevania - Enemies & Bosses - Enemies_208
+  - first:
+      213: 3714704538490099877
+    second: NES - Castlevania - Enemies & Bosses - Enemies_209
+  - first:
+      213: -8617759467545322369
+    second: NES - Castlevania - Enemies & Bosses - Enemies_210
+  - first:
+      213: 9129715826026049917
+    second: NES - Castlevania - Enemies & Bosses - Enemies_211
+  - first:
+      213: 5644203566593342076
+    second: NES - Castlevania - Enemies & Bosses - Enemies_212
+  - first:
+      213: 4830419670020717750
+    second: NES - Castlevania - Enemies & Bosses - Enemies_213
+  - first:
+      213: -2270032741991232322
+    second: NES - Castlevania - Enemies & Bosses - Enemies_214
+  - first:
+      213: 1148848580894148131
+    second: NES - Castlevania - Enemies & Bosses - Enemies_215
+  - first:
+      213: -2457669008654233638
+    second: NES - Castlevania - Enemies & Bosses - Enemies_216
+  - first:
+      213: 7860751038422355582
+    second: NES - Castlevania - Enemies & Bosses - Enemies_217
+  - first:
+      213: -2392252364994244677
+    second: NES - Castlevania - Enemies & Bosses - Enemies_218
+  - first:
+      213: 5616114964674429800
+    second: NES - Castlevania - Enemies & Bosses - Enemies_219
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 181
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37919785288fc7520800000000000000
+      internalID: 2701307115229223283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc337a080434a71f0800000000000000
+      internalID: -1046450019094809651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_2
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 181
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42517669363d94ee0800000000000000
+      internalID: -1276256594704263900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 181
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5401b63a70c33870800000000000000
+      internalID: 8661478139499709535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_4
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338ab2c44a5ef5330800000000000000
+      internalID: 3701929912537163827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_5
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 181
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e75fc7d11efb76b0800000000000000
+      internalID: -5297361184082667546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_6
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 181
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06536a82997bb71a0800000000000000
+      internalID: -6810648143027882656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_7
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110ebb12c7bc240e0800000000000000
+      internalID: -2287041926748446703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_8
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5496addda28ed80800000000000000
+      internalID: -8221273987424369209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_9
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db18d323fed376b0800000000000000
+      internalID: -5299647200625157160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_10
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98cc93579e41bc10800000000000000
+      internalID: 2067520115789580444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_11
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 180
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c64100fe77428f0800000000000000
+      internalID: -566195784759612414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_12
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 181
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06adca28816c59f0800000000000000
+      internalID: -478400222946548213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_13
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3b3dab865a92340800000000000000
+      internalID: 4839581143815926780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_14
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e555c02c80f845a0800000000000000
+      internalID: -6536710374492383767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_15
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 181
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caed6553c741367d0800000000000000
+      internalID: -2926472809157304660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 181
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11e9cb077881e2f0800000000000000
+      internalID: -945324401890828001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_17
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 181
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344aa559207a530a0800000000000000
+      internalID: -6902427224337898429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 180
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb18966fa6f6e6d0800000000000000
+      internalID: -2961408471748568081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_19
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721c1a05f70049cb0800000000000000
+      internalID: -4858257551212297945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359abd0fc2af07910800000000000000
+      internalID: 1833240119266224467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_21
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 181
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dffb43946b33e10800000000000000
+      internalID: 2176283470483946805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_22
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 181
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe9e27821dd06a0800000000000000
+      internalID: -6481294317059445780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_23
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bee6462ea577adc0800000000000000
+      internalID: -3627801583996703050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_24
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 181
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9020da083f23ca30800000000000000
+      internalID: 4234279992404484250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_25
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a31c0bfd90045000800000000000000
+      internalID: 23644576565433250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_26
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b1a7494ad575530800000000000000
+      internalID: 3843643768431057761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_27
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 181
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d512e2b7c3a54ac0800000000000000
+      internalID: -3871508226560092719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_28
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 181
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f12bb8d435dfcc0800000000000000
+      internalID: -3675690128343163053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_29
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d166bc75709193570800000000000000
+      internalID: 8446810095438489117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_30
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 181
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba28c8efb7093ce0800000000000000
+      internalID: -1425099286260471108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_31
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 181
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b01b6b00d273280800000000000000
+      internalID: -9063726243971527821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_32
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f257a83b84457b0800000000000000
+      internalID: -5236480530765762746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_33
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60d8618f72da0740800000000000000
+      internalID: 5119135371533799533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_34
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 181
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fb5bf6ff9c54630800000000000000
+      internalID: 3910753950369169300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_35
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3230991163872e30800000000000000
+      internalID: 4478692807507194429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_36
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 180
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace07bda6d6fb8a20800000000000000
+      internalID: 3065815373253643978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_37
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56ae945395fc8040800000000000000
+      internalID: 4651362528295560797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_38
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b243110994840290800000000000000
+      internalID: -7925063651582328138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 162
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6473b4ee330c883c0800000000000000
+      internalID: -4357021310207183034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_40
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 162
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0734b8b8f37e3c420800000000000000
+      internalID: 2649215265934099312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_41
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148f3d045efc08950800000000000000
+      internalID: 6449383249936644161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_42
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 162
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1360cef98d94710800000000000000
+      internalID: 1678110517543449058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_43
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 164
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090664b4545606bd0800000000000000
+      internalID: -2638998033349058416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_44
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 162
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de103896bae080eb0800000000000000
+      internalID: -4753533277317168659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_45
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 162
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ec04d91189ea0d0800000000000000
+      internalID: -3409620666452750694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BatFly1
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663faa4fb08465870800000000000000
+      internalID: 8671197348735152998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BatFly2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 165
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66eb407a1fc13340800000000000000
+      internalID: 4841878786860115565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BatFly3
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 163
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e19c58249378570800000000000000
+      internalID: 8468800582168682057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_49
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 164
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0f64b34cd662ce0800000000000000
+      internalID: -1430335142068031269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_50
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6cb6623b09f2dc0800000000000000
+      internalID: -3661548872910780755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_51
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 165
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315add3f933aca070800000000000000
+      internalID: 8119043697542014227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_52
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 163
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050805bc16bb0ed10800000000000000
+      internalID: 2152926650580369488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_53
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 162
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12953a35f7ceb5090800000000000000
+      internalID: -8044576277759043295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_54
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 162
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfd6c0e87ceb5a80800000000000000
+      internalID: -8476921869683466295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_55
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44114cfde65bcbda0800000000000000
+      internalID: -5927663521721216700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_56
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 162
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad31fe27c522b3c40800000000000000
+      internalID: 5493021950969058266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_57
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8584069c136e150800000000000000
+      internalID: 5901459102689155313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_58
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844f87634795ba550800000000000000
+      internalID: 6173126069906371656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_59
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d771cc3a2fe5710800000000000000
+      internalID: 1684050096000826646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_60
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 162
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc888bcb751857370800000000000000
+      internalID: 8319698100465207500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_61
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 162
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464689e0592f138e0800000000000000
+      internalID: -1715323261042531228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZombieWalk1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 129
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b746bc4e5a5efa3f0800000000000000
+      internalID: -887238100897799045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ZombieWalk2
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 129
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d86b2d8a1672ea0800000000000000
+      internalID: -5897637809300796016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_64
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 129
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29f6e79bc44c72c0800000000000000
+      internalID: -4432592292021864149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_65
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 129
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a8cb3df4f1867a0800000000000000
+      internalID: -6383818044082451891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_66
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 129
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d3bbc496ae54700800000000000000
+      internalID: 524082669638335844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_67
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 129
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d07ec768c383db30800000000000000
+      internalID: 4310934165081977041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_68
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 154
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b6c9934d5e4a020800000000000000
+      internalID: 2352257605056621352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_69
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 149
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a07f13fe8278fdb0800000000000000
+      internalID: -4757927048027082586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_70
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 129
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2518fc8bae48310800000000000000
+      internalID: 1406507063122678493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_71
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 129
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55500b12b36e1260800000000000000
+      internalID: 7070198081626592602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_72
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 129
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e285fddd60f9a5700800000000000000
+      internalID: 529910758010476590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_73
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fbb908c4a6b4f80800000000000000
+      internalID: -8121280626224808109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_74
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 127
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ba0b06f3930a4d0800000000000000
+      internalID: -3125435197027210351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_75
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c046b540b376500800000000000000
+      internalID: 389344782690028658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_76
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 127
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490e1c1b0f4751760800000000000000
+      internalID: 7427971737540747412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_77
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 126
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04665556d87a2060800000000000000
+      internalID: 6929483838612988942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_78
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa85fe6e3303df60800000000000000
+      internalID: 8057787724980390570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_79
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fa87fb29bcf7d70800000000000000
+      internalID: 9043170407921266472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_80
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 127
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ad17bf7ce379f20800000000000000
+      internalID: 3429278669903878756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_81
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 127
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e4ef62c6bd2b5d0800000000000000
+      internalID: -3048132740219253117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_82
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 127
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950c9877d576a05b0800000000000000
+      internalID: -5401391151942352807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_83
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 127
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899b6b57c85398330800000000000000
+      internalID: 3713558245130287512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_84
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff423b884e5f6740800000000000000
+      internalID: 5147436564773752822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_85
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 127
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bada0482c0c4840800000000000000
+      internalID: 5209552235984169870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_86
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9daa8f2789fcaf60800000000000000
+      internalID: 8047080993217752479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_87
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b51f338e3fb6ee0800000000000000
+      internalID: -1266650691545244781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_88
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 127
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f19d89b409b0e560800000000000000
+      internalID: 7341070822557979123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_89
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 127
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab2fdd08b73f0740800000000000000
+      internalID: 5120372564989782957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_90
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 127
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7052421c08401840800000000000000
+      internalID: 5192729587041325180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_91
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95063e4b87b48dd90800000000000000
+      internalID: -7072820232982405031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_92
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385d561db7f63ce20800000000000000
+      internalID: 3369659523788035459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_93
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261b552e3bbd2e5b0800000000000000
+      internalID: -5340464642465091230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_94
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 127
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0266eb23aa13a46e0800000000000000
+      internalID: -1852613689643997664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_95
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 127
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a8fa021bd0c1c30800000000000000
+      internalID: 4331351996032322057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_96
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 127
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08d45909aa73aa50800000000000000
+      internalID: 6531198751041968142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_97
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 127
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250fa28bfc5eb84c0800000000000000
+      internalID: -4284077940202082222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_98
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 127
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c7151ea20f2a7d0800000000000000
+      internalID: -2908498342368412520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_99
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 127
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5605dcc6f7e4e880800000000000000
+      internalID: -8582479942676838819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbbfbff075011e10800000000000000
+      internalID: 2166518878627150777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_101
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 117
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c6ed3721d9153e0800000000000000
+      internalID: -2066698051407418273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_102
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd29e86e312be280800000000000000
+      internalID: -9013073677320114743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_103
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ba97dc5d994aac0800000000000000
+      internalID: -3844779038313174132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_104
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 117
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dd9de2189e1aba0800000000000000
+      internalID: -6079321280927376116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_105
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac805b76d38d2550800000000000000
+      internalID: 6137706824390970536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_106
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21acbebd518a74280800000000000000
+      internalID: -9059087313595020782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_107
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4f37933f1e00130800000000000000
+      internalID: 3531070542615672025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_108
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10330d8d85d15d130800000000000000
+      internalID: 3590808545329689345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_109
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a945f4565d54ff0800000000000000
+      internalID: -52401189545534890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_110
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99a49c6b66ca4410800000000000000
+      internalID: 1462199193720629661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_111
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042a389d6c650d490800000000000000
+      internalID: -7723577948887604672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_112
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e37f9501d4b5330800000000000000
+      internalID: 3700636251439185497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_113
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 117
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1735fa815df2f150800000000000000
+      internalID: 5905060588101646109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_114
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c3ad9d33e7cc280800000000000000
+      internalID: -9021697192366556005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_115
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2fa92a5e3954400800000000000000
+      internalID: 307814764029604522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_116
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8bd7d08bbf62b80800000000000000
+      internalID: -8419765685403666248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_117
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b78d44c60c3936e0800000000000000
+      internalID: -1857387371552733264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_118
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf5a6a4f2a223550800000000000000
+      internalID: 6139015624659722166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_119
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 117
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9cb2cc88067dc10800000000000000
+      internalID: 2078235893712013750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_120
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 117
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6e4dea102553860800000000000000
+      internalID: 7508998120891803364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_121
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a621aac723e965b60800000000000000
+      internalID: 7734543349732479594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_122
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4482e947008542bb0800000000000000
+      internalID: -4961744130475677628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_123
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e170aa3da1fc070800000000000000
+      internalID: 8128745348820049508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_124
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f986acad145796f0800000000000000
+      internalID: -677980732468590090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_125
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9015e1d420fd360800000000000000
+      internalID: 7196473259805706665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_126
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dded7f73ddafa20800000000000000
+      internalID: 3097030926222155061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_127
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 117
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4b294f03aea4f40800000000000000
+      internalID: 5713636573255480540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_128
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c393f324039994650800000000000000
+      internalID: 6217669193110599996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_129
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7afc1229450a1370800000000000000
+      internalID: 8293947475419265660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_130
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97663da5b1eddc620800000000000000
+      internalID: 2796135152736233081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_131
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8548f9ec9754f80800000000000000
+      internalID: -8122952424546346838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_132
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 117
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7768feaa7df058170800000000000000
+      internalID: 8179961717148583543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_133
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 117
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a2ae22d391a3420800000000000000
+      internalID: 2610426684384094855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_134
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ac5109bacd9d000800000000000000
+      internalID: 61322699361077896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_135
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 117
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff974e03269d0d50800000000000000
+      internalID: 6705180497532133364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_136
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 117
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665a22b3abc15a730800000000000000
+      internalID: 4009642629424915814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_137
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 117
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5cb5e98830599e0800000000000000
+      internalID: -1615381006035204628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_138
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01d85d2716fb0e80800000000000000
+      internalID: -8211198916174491378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_139
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 117
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da4714ee31e1c9e0800000000000000
+      internalID: -1602752332136232232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_140
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec2b25440c04b8c0800000000000000
+      internalID: -3984546557836186399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_141
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f83186739e265f0800000000000000
+      internalID: -764792562520977554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_142
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfe652c9912833d0800000000000000
+      internalID: -3226792188736770099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_143
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 98
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af774689a3fa0d560800000000000000
+      internalID: 7336556459186223098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_144
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 82
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2477f9fe109414230800000000000000
+      internalID: 3621255848046589762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_145
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 82
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce52f23100eda8360800000000000000
+      internalID: 7172789448444159468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_146
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 107
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30f3427e6869fa40800000000000000
+      internalID: 5402464051580366908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_147
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 98
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e37cf8ad9d9eae0800000000000000
+      internalID: -1519443866522534292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_148
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 98
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597d40d7b29665a20800000000000000
+      internalID: 3050741433092069269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_149
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 98
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14e6a24b7b1da330800000000000000
+      internalID: 3723662683118429210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_150
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 98
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1649a204a82cd40800000000000000
+      internalID: 5603192894599225780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_151
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 99
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fe450b27b011c10800000000000000
+      internalID: 2022410294878596946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_152
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 98
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572d8386a7814a0a0800000000000000
+      internalID: -6871340217446903179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_153
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 99
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c454612faa64b6b10800000000000000
+      internalID: 1975750561552024908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_154
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 98
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e639e962bdaa630800000000000000
+      internalID: 3939201783004622364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_155
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 82
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ba1be79058e7110800000000000000
+      internalID: 1260591221537090367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_156
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 82
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241034d3baa58e7b0800000000000000
+      internalID: -5194802478658158270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_157
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 98
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d8a5b73bf1f3000800000000000000
+      internalID: 17767779261910278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_158
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 99
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7cc74394ce02a20800000000000000
+      internalID: 3035685948005074937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_159
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 99
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe99efdfe9bae970800000000000000
+      internalID: 8785038463044525815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27a484bd94aa8f30800000000000000
+      internalID: 4578652968420943660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_161
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 70
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cc72ee8c3b9b050800000000000000
+      internalID: 5816878069296123018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_162
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 69
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d5a3720dc3ae600800000000000000
+      internalID: 498277573486861714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_163
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2eaf03a91505900800000000000000
+      internalID: 671126067166765813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_164
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606000c4161174b10800000000000000
+      internalID: 1965558871955080710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_165
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1278bb395309f3330800000000000000
+      internalID: 3692828779253303073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_166
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 70
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81de502978c24f8a0800000000000000
+      internalID: -6272339420238189288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_167
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 70
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4376113e4af2aa0800000000000000
+      internalID: -6183542468199893840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_168
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b253bfd34f2bc00c0800000000000000
+      internalID: -4608111556625222357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_169
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9c558d764cd4270800000000000000
+      internalID: 8236455243820681667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_170
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 70
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632b82abad2e18030800000000000000
+      internalID: 3495324214870192694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_171
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59027f7af75478070800000000000000
+      internalID: 8108526068685021333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_172
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9882c6889710380800000000000000
+      internalID: -9006784152927172104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_173
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b74b5910fb469e0800000000000000
+      internalID: -1628967151673771243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_174
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72ea3e4326585a80800000000000000
+      internalID: -8477931588888632709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_175
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c49b042a4637aff0800000000000000
+      internalID: -24991580867029819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_176
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2707d9ec051a720800000000000000
+      internalID: 2855652487064482527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_177
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eec329939865a140800000000000000
+      internalID: 4730301966761316068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_178
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31839228a19b0bf10800000000000000
+      internalID: 2283528534580869139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_179
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 70
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffe9c176a1967940800000000000000
+      internalID: 5293578556080254962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_180
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07411322958cb5c0800000000000000
+      internalID: -4198333889916090614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_181
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce23d11c461079e00800000000000000
+      internalID: 1051310570262573804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_182
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0354a3452ead15bc0800000000000000
+      internalID: -3796012345286048464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_183
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613f82ccb5ddff5a0800000000000000
+      internalID: -6485221552053226730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_184
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a7ed54d8a9b1560800000000000000
+      internalID: 7285586753755183634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_185
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 70
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc734b0a38bf51d0800000000000000
+      internalID: -3359764237558514510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_186
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 70
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c67a5f2456b9010800000000000000
+      internalID: 1196661464260635755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_187
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465a2055904e5ab40800000000000000
+      internalID: 5451013652733928804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_188
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 70
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5702d107fd23fee20800000000000000
+      internalID: 3381977780418584693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_189
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880e1530cd2e74ef0800000000000000
+      internalID: -123881030153019256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_190
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1661e0a116a2960800000000000000
+      internalID: 7577976087537672700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_191
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adc3395bae8b0c20800000000000000
+      internalID: 3173787228999765413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_192
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 65
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fa6c941ffc04a80800000000000000
+      internalID: -8484553062734188782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_193
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd86d6f386e773d0800000000000000
+      internalID: -3208842755021828614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_194
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb30d245845a5f3e0800000000000000
+      internalID: -2020527127737334853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_195
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed874cde7a037c590800000000000000
+      internalID: -7654095543886120738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_196
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbc9835fb052f130800000000000000
+      internalID: 3599027834892962738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_197
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766f3d27290da3e30800000000000000
+      internalID: 4484125706411046503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_198
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b605230c92f9b00800000000000000
+      internalID: 837433961168792365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_199
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 70
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e07f51c40c76280800000000000000
+      internalID: -9050053493159162358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_200
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424e657ff74651ab0800000000000000
+      internalID: -5038010107370740700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_201
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a44fc68ba95ccf50800000000000000
+      internalID: 6902990922088137893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_202
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 35
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bf7c1f605dd66c0800000000000000
+      internalID: -4148425455935423665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_203
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 51
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcbb57d2b4276c90800000000000000
+      internalID: -7176727130655703811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_204
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 51
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163aa083175f9fef0800000000000000
+      internalID: -73758052254571679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_205
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 51
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f9a23bc462e4210800000000000000
+      internalID: 1319033851731419020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_206
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 60
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c572bc2a8d5bb2bc0800000000000000
+      internalID: -3806749117962836132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_207
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 51
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036036efca002d350800000000000000
+      internalID: 6039890793259533872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_208
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 51
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eceeb29e4e3c490800000000000000
+      internalID: -7727080845522055571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_209
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 35
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8db3ea8184d8330800000000000000
+      internalID: 3714704538490099877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_210
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 35
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c93315c61976880800000000000000
+      internalID: -8617759467545322369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_211
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 35
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d717b862c2443be70800000000000000
+      internalID: 9129715826026049917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_212
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 35
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7af9c25d3d345e40800000000000000
+      internalID: 5644203566593342076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_213
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 53
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcf4a3e819190340800000000000000
+      internalID: 4830419670020717750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_214
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 53
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc4b119f393f70e0800000000000000
+      internalID: -2270032741991232322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_215
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 51
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32648ec82b781ff00800000000000000
+      internalID: 1148848580894148131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_216
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 51
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf8da3de0b94edd0800000000000000
+      internalID: -2457669008654233638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_217
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 52
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e82f0eb6ff61d60800000000000000
+      internalID: 7860751038422355582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_218
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 52
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf0e6316230dced0800000000000000
+      internalID: -2392252364994244677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Enemies & Bosses - Enemies_219
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 226
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863cc2f0ec270fd40800000000000000
+      internalID: 5616114964674429800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c5c2d1ea0aa1cb449913423a399f6ed5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BatFly1: 8671197348735152998
+      BatFly2: 4841878786860115565
+      BatFly3: 8468800582168682057
+      NES - Castlevania - Enemies & Bosses - Enemies_0: 2701307115229223283
+      NES - Castlevania - Enemies & Bosses - Enemies_1: -1046450019094809651
+      NES - Castlevania - Enemies & Bosses - Enemies_10: 2067520115789580444
+      NES - Castlevania - Enemies & Bosses - Enemies_100: 2166518878627150777
+      NES - Castlevania - Enemies & Bosses - Enemies_101: -2066698051407418273
+      NES - Castlevania - Enemies & Bosses - Enemies_102: -9013073677320114743
+      NES - Castlevania - Enemies & Bosses - Enemies_103: -3844779038313174132
+      NES - Castlevania - Enemies & Bosses - Enemies_104: -6079321280927376116
+      NES - Castlevania - Enemies & Bosses - Enemies_105: 6137706824390970536
+      NES - Castlevania - Enemies & Bosses - Enemies_106: -9059087313595020782
+      NES - Castlevania - Enemies & Bosses - Enemies_107: 3531070542615672025
+      NES - Castlevania - Enemies & Bosses - Enemies_108: 3590808545329689345
+      NES - Castlevania - Enemies & Bosses - Enemies_109: -52401189545534890
+      NES - Castlevania - Enemies & Bosses - Enemies_11: -566195784759612414
+      NES - Castlevania - Enemies & Bosses - Enemies_110: 1462199193720629661
+      NES - Castlevania - Enemies & Bosses - Enemies_111: -7723577948887604672
+      NES - Castlevania - Enemies & Bosses - Enemies_112: 3700636251439185497
+      NES - Castlevania - Enemies & Bosses - Enemies_113: 5905060588101646109
+      NES - Castlevania - Enemies & Bosses - Enemies_114: -9021697192366556005
+      NES - Castlevania - Enemies & Bosses - Enemies_115: 307814764029604522
+      NES - Castlevania - Enemies & Bosses - Enemies_116: -8419765685403666248
+      NES - Castlevania - Enemies & Bosses - Enemies_117: -1857387371552733264
+      NES - Castlevania - Enemies & Bosses - Enemies_118: 6139015624659722166
+      NES - Castlevania - Enemies & Bosses - Enemies_119: 2078235893712013750
+      NES - Castlevania - Enemies & Bosses - Enemies_12: -478400222946548213
+      NES - Castlevania - Enemies & Bosses - Enemies_120: 7508998120891803364
+      NES - Castlevania - Enemies & Bosses - Enemies_121: 7734543349732479594
+      NES - Castlevania - Enemies & Bosses - Enemies_122: -4961744130475677628
+      NES - Castlevania - Enemies & Bosses - Enemies_123: 8128745348820049508
+      NES - Castlevania - Enemies & Bosses - Enemies_124: -677980732468590090
+      NES - Castlevania - Enemies & Bosses - Enemies_125: 7196473259805706665
+      NES - Castlevania - Enemies & Bosses - Enemies_126: 3097030926222155061
+      NES - Castlevania - Enemies & Bosses - Enemies_127: 5713636573255480540
+      NES - Castlevania - Enemies & Bosses - Enemies_128: 6217669193110599996
+      NES - Castlevania - Enemies & Bosses - Enemies_129: 8293947475419265660
+      NES - Castlevania - Enemies & Bosses - Enemies_13: 4839581143815926780
+      NES - Castlevania - Enemies & Bosses - Enemies_130: 2796135152736233081
+      NES - Castlevania - Enemies & Bosses - Enemies_131: -8122952424546346838
+      NES - Castlevania - Enemies & Bosses - Enemies_132: 8179961717148583543
+      NES - Castlevania - Enemies & Bosses - Enemies_133: 2610426684384094855
+      NES - Castlevania - Enemies & Bosses - Enemies_134: 61322699361077896
+      NES - Castlevania - Enemies & Bosses - Enemies_135: 6705180497532133364
+      NES - Castlevania - Enemies & Bosses - Enemies_136: 4009642629424915814
+      NES - Castlevania - Enemies & Bosses - Enemies_137: -1615381006035204628
+      NES - Castlevania - Enemies & Bosses - Enemies_138: -8211198916174491378
+      NES - Castlevania - Enemies & Bosses - Enemies_139: -1602752332136232232
+      NES - Castlevania - Enemies & Bosses - Enemies_14: -6536710374492383767
+      NES - Castlevania - Enemies & Bosses - Enemies_140: -3984546557836186399
+      NES - Castlevania - Enemies & Bosses - Enemies_141: -764792562520977554
+      NES - Castlevania - Enemies & Bosses - Enemies_142: -3226792188736770099
+      NES - Castlevania - Enemies & Bosses - Enemies_143: 7336556459186223098
+      NES - Castlevania - Enemies & Bosses - Enemies_144: 3621255848046589762
+      NES - Castlevania - Enemies & Bosses - Enemies_145: 7172789448444159468
+      NES - Castlevania - Enemies & Bosses - Enemies_146: 5402464051580366908
+      NES - Castlevania - Enemies & Bosses - Enemies_147: -1519443866522534292
+      NES - Castlevania - Enemies & Bosses - Enemies_148: 3050741433092069269
+      NES - Castlevania - Enemies & Bosses - Enemies_149: 3723662683118429210
+      NES - Castlevania - Enemies & Bosses - Enemies_15: -2926472809157304660
+      NES - Castlevania - Enemies & Bosses - Enemies_150: 5603192894599225780
+      NES - Castlevania - Enemies & Bosses - Enemies_151: 2022410294878596946
+      NES - Castlevania - Enemies & Bosses - Enemies_152: -6871340217446903179
+      NES - Castlevania - Enemies & Bosses - Enemies_153: 1975750561552024908
+      NES - Castlevania - Enemies & Bosses - Enemies_154: 3939201783004622364
+      NES - Castlevania - Enemies & Bosses - Enemies_155: 1260591221537090367
+      NES - Castlevania - Enemies & Bosses - Enemies_156: -5194802478658158270
+      NES - Castlevania - Enemies & Bosses - Enemies_157: 17767779261910278
+      NES - Castlevania - Enemies & Bosses - Enemies_158: 3035685948005074937
+      NES - Castlevania - Enemies & Bosses - Enemies_159: 8785038463044525815
+      NES - Castlevania - Enemies & Bosses - Enemies_16: -945324401890828001
+      NES - Castlevania - Enemies & Bosses - Enemies_160: 4578652968420943660
+      NES - Castlevania - Enemies & Bosses - Enemies_161: 5816878069296123018
+      NES - Castlevania - Enemies & Bosses - Enemies_162: 498277573486861714
+      NES - Castlevania - Enemies & Bosses - Enemies_163: 671126067166765813
+      NES - Castlevania - Enemies & Bosses - Enemies_164: 1965558871955080710
+      NES - Castlevania - Enemies & Bosses - Enemies_165: 3692828779253303073
+      NES - Castlevania - Enemies & Bosses - Enemies_166: -6272339420238189288
+      NES - Castlevania - Enemies & Bosses - Enemies_167: -6183542468199893840
+      NES - Castlevania - Enemies & Bosses - Enemies_168: -4608111556625222357
+      NES - Castlevania - Enemies & Bosses - Enemies_169: 8236455243820681667
+      NES - Castlevania - Enemies & Bosses - Enemies_17: -6902427224337898429
+      NES - Castlevania - Enemies & Bosses - Enemies_170: 3495324214870192694
+      NES - Castlevania - Enemies & Bosses - Enemies_171: 8108526068685021333
+      NES - Castlevania - Enemies & Bosses - Enemies_172: -9006784152927172104
+      NES - Castlevania - Enemies & Bosses - Enemies_173: -1628967151673771243
+      NES - Castlevania - Enemies & Bosses - Enemies_174: -8477931588888632709
+      NES - Castlevania - Enemies & Bosses - Enemies_175: -24991580867029819
+      NES - Castlevania - Enemies & Bosses - Enemies_176: 2855652487064482527
+      NES - Castlevania - Enemies & Bosses - Enemies_177: 4730301966761316068
+      NES - Castlevania - Enemies & Bosses - Enemies_178: 2283528534580869139
+      NES - Castlevania - Enemies & Bosses - Enemies_179: 5293578556080254962
+      NES - Castlevania - Enemies & Bosses - Enemies_18: -2961408471748568081
+      NES - Castlevania - Enemies & Bosses - Enemies_180: -4198333889916090614
+      NES - Castlevania - Enemies & Bosses - Enemies_181: 1051310570262573804
+      NES - Castlevania - Enemies & Bosses - Enemies_182: -3796012345286048464
+      NES - Castlevania - Enemies & Bosses - Enemies_183: -6485221552053226730
+      NES - Castlevania - Enemies & Bosses - Enemies_184: 7285586753755183634
+      NES - Castlevania - Enemies & Bosses - Enemies_185: -3359764237558514510
+      NES - Castlevania - Enemies & Bosses - Enemies_186: 1196661464260635755
+      NES - Castlevania - Enemies & Bosses - Enemies_187: 5451013652733928804
+      NES - Castlevania - Enemies & Bosses - Enemies_188: 3381977780418584693
+      NES - Castlevania - Enemies & Bosses - Enemies_189: -123881030153019256
+      NES - Castlevania - Enemies & Bosses - Enemies_19: -4858257551212297945
+      NES - Castlevania - Enemies & Bosses - Enemies_190: 7577976087537672700
+      NES - Castlevania - Enemies & Bosses - Enemies_191: 3173787228999765413
+      NES - Castlevania - Enemies & Bosses - Enemies_192: -8484553062734188782
+      NES - Castlevania - Enemies & Bosses - Enemies_193: -3208842755021828614
+      NES - Castlevania - Enemies & Bosses - Enemies_194: -2020527127737334853
+      NES - Castlevania - Enemies & Bosses - Enemies_195: -7654095543886120738
+      NES - Castlevania - Enemies & Bosses - Enemies_196: 3599027834892962738
+      NES - Castlevania - Enemies & Bosses - Enemies_197: 4484125706411046503
+      NES - Castlevania - Enemies & Bosses - Enemies_198: 837433961168792365
+      NES - Castlevania - Enemies & Bosses - Enemies_199: -9050053493159162358
+      NES - Castlevania - Enemies & Bosses - Enemies_2: -1276256594704263900
+      NES - Castlevania - Enemies & Bosses - Enemies_20: 1833240119266224467
+      NES - Castlevania - Enemies & Bosses - Enemies_200: -5038010107370740700
+      NES - Castlevania - Enemies & Bosses - Enemies_201: 6902990922088137893
+      NES - Castlevania - Enemies & Bosses - Enemies_202: -4148425455935423665
+      NES - Castlevania - Enemies & Bosses - Enemies_203: -7176727130655703811
+      NES - Castlevania - Enemies & Bosses - Enemies_204: -73758052254571679
+      NES - Castlevania - Enemies & Bosses - Enemies_205: 1319033851731419020
+      NES - Castlevania - Enemies & Bosses - Enemies_206: -3806749117962836132
+      NES - Castlevania - Enemies & Bosses - Enemies_207: 6039890793259533872
+      NES - Castlevania - Enemies & Bosses - Enemies_208: -7727080845522055571
+      NES - Castlevania - Enemies & Bosses - Enemies_209: 3714704538490099877
+      NES - Castlevania - Enemies & Bosses - Enemies_21: 2176283470483946805
+      NES - Castlevania - Enemies & Bosses - Enemies_210: -8617759467545322369
+      NES - Castlevania - Enemies & Bosses - Enemies_211: 9129715826026049917
+      NES - Castlevania - Enemies & Bosses - Enemies_212: 5644203566593342076
+      NES - Castlevania - Enemies & Bosses - Enemies_213: 4830419670020717750
+      NES - Castlevania - Enemies & Bosses - Enemies_214: -2270032741991232322
+      NES - Castlevania - Enemies & Bosses - Enemies_215: 1148848580894148131
+      NES - Castlevania - Enemies & Bosses - Enemies_216: -2457669008654233638
+      NES - Castlevania - Enemies & Bosses - Enemies_217: 7860751038422355582
+      NES - Castlevania - Enemies & Bosses - Enemies_218: -2392252364994244677
+      NES - Castlevania - Enemies & Bosses - Enemies_219: 5616114964674429800
+      NES - Castlevania - Enemies & Bosses - Enemies_22: -6481294317059445780
+      NES - Castlevania - Enemies & Bosses - Enemies_23: -3627801583996703050
+      NES - Castlevania - Enemies & Bosses - Enemies_24: 4234279992404484250
+      NES - Castlevania - Enemies & Bosses - Enemies_25: 23644576565433250
+      NES - Castlevania - Enemies & Bosses - Enemies_26: 3843643768431057761
+      NES - Castlevania - Enemies & Bosses - Enemies_27: -3871508226560092719
+      NES - Castlevania - Enemies & Bosses - Enemies_28: -3675690128343163053
+      NES - Castlevania - Enemies & Bosses - Enemies_29: 8446810095438489117
+      NES - Castlevania - Enemies & Bosses - Enemies_3: 8661478139499709535
+      NES - Castlevania - Enemies & Bosses - Enemies_30: -1425099286260471108
+      NES - Castlevania - Enemies & Bosses - Enemies_31: -9063726243971527821
+      NES - Castlevania - Enemies & Bosses - Enemies_32: -5236480530765762746
+      NES - Castlevania - Enemies & Bosses - Enemies_33: 5119135371533799533
+      NES - Castlevania - Enemies & Bosses - Enemies_34: 3910753950369169300
+      NES - Castlevania - Enemies & Bosses - Enemies_35: 4478692807507194429
+      NES - Castlevania - Enemies & Bosses - Enemies_36: 3065815373253643978
+      NES - Castlevania - Enemies & Bosses - Enemies_37: 4651362528295560797
+      NES - Castlevania - Enemies & Bosses - Enemies_38: -7925063651582328138
+      NES - Castlevania - Enemies & Bosses - Enemies_39: -4357021310207183034
+      NES - Castlevania - Enemies & Bosses - Enemies_4: 3701929912537163827
+      NES - Castlevania - Enemies & Bosses - Enemies_40: 2649215265934099312
+      NES - Castlevania - Enemies & Bosses - Enemies_41: 6449383249936644161
+      NES - Castlevania - Enemies & Bosses - Enemies_42: 1678110517543449058
+      NES - Castlevania - Enemies & Bosses - Enemies_43: -2638998033349058416
+      NES - Castlevania - Enemies & Bosses - Enemies_44: -4753533277317168659
+      NES - Castlevania - Enemies & Bosses - Enemies_45: -3409620666452750694
+      NES - Castlevania - Enemies & Bosses - Enemies_49: -1430335142068031269
+      NES - Castlevania - Enemies & Bosses - Enemies_5: -5297361184082667546
+      NES - Castlevania - Enemies & Bosses - Enemies_50: -3661548872910780755
+      NES - Castlevania - Enemies & Bosses - Enemies_51: 8119043697542014227
+      NES - Castlevania - Enemies & Bosses - Enemies_52: 2152926650580369488
+      NES - Castlevania - Enemies & Bosses - Enemies_53: -8044576277759043295
+      NES - Castlevania - Enemies & Bosses - Enemies_54: -8476921869683466295
+      NES - Castlevania - Enemies & Bosses - Enemies_55: -5927663521721216700
+      NES - Castlevania - Enemies & Bosses - Enemies_56: 5493021950969058266
+      NES - Castlevania - Enemies & Bosses - Enemies_57: 5901459102689155313
+      NES - Castlevania - Enemies & Bosses - Enemies_58: 6173126069906371656
+      NES - Castlevania - Enemies & Bosses - Enemies_59: 1684050096000826646
+      NES - Castlevania - Enemies & Bosses - Enemies_6: -6810648143027882656
+      NES - Castlevania - Enemies & Bosses - Enemies_60: 8319698100465207500
+      NES - Castlevania - Enemies & Bosses - Enemies_61: -1715323261042531228
+      NES - Castlevania - Enemies & Bosses - Enemies_64: -4432592292021864149
+      NES - Castlevania - Enemies & Bosses - Enemies_65: -6383818044082451891
+      NES - Castlevania - Enemies & Bosses - Enemies_66: 524082669638335844
+      NES - Castlevania - Enemies & Bosses - Enemies_67: 4310934165081977041
+      NES - Castlevania - Enemies & Bosses - Enemies_68: 2352257605056621352
+      NES - Castlevania - Enemies & Bosses - Enemies_69: -4757927048027082586
+      NES - Castlevania - Enemies & Bosses - Enemies_7: -2287041926748446703
+      NES - Castlevania - Enemies & Bosses - Enemies_70: 1406507063122678493
+      NES - Castlevania - Enemies & Bosses - Enemies_71: 7070198081626592602
+      NES - Castlevania - Enemies & Bosses - Enemies_72: 529910758010476590
+      NES - Castlevania - Enemies & Bosses - Enemies_73: -8121280626224808109
+      NES - Castlevania - Enemies & Bosses - Enemies_74: -3125435197027210351
+      NES - Castlevania - Enemies & Bosses - Enemies_75: 389344782690028658
+      NES - Castlevania - Enemies & Bosses - Enemies_76: 7427971737540747412
+      NES - Castlevania - Enemies & Bosses - Enemies_77: 6929483838612988942
+      NES - Castlevania - Enemies & Bosses - Enemies_78: 8057787724980390570
+      NES - Castlevania - Enemies & Bosses - Enemies_79: 9043170407921266472
+      NES - Castlevania - Enemies & Bosses - Enemies_8: -8221273987424369209
+      NES - Castlevania - Enemies & Bosses - Enemies_80: 3429278669903878756
+      NES - Castlevania - Enemies & Bosses - Enemies_81: -3048132740219253117
+      NES - Castlevania - Enemies & Bosses - Enemies_82: -5401391151942352807
+      NES - Castlevania - Enemies & Bosses - Enemies_83: 3713558245130287512
+      NES - Castlevania - Enemies & Bosses - Enemies_84: 5147436564773752822
+      NES - Castlevania - Enemies & Bosses - Enemies_85: 5209552235984169870
+      NES - Castlevania - Enemies & Bosses - Enemies_86: 8047080993217752479
+      NES - Castlevania - Enemies & Bosses - Enemies_87: -1266650691545244781
+      NES - Castlevania - Enemies & Bosses - Enemies_88: 7341070822557979123
+      NES - Castlevania - Enemies & Bosses - Enemies_89: 5120372564989782957
+      NES - Castlevania - Enemies & Bosses - Enemies_9: -5299647200625157160
+      NES - Castlevania - Enemies & Bosses - Enemies_90: 5192729587041325180
+      NES - Castlevania - Enemies & Bosses - Enemies_91: -7072820232982405031
+      NES - Castlevania - Enemies & Bosses - Enemies_92: 3369659523788035459
+      NES - Castlevania - Enemies & Bosses - Enemies_93: -5340464642465091230
+      NES - Castlevania - Enemies & Bosses - Enemies_94: -1852613689643997664
+      NES - Castlevania - Enemies & Bosses - Enemies_95: 4331351996032322057
+      NES - Castlevania - Enemies & Bosses - Enemies_96: 6531198751041968142
+      NES - Castlevania - Enemies & Bosses - Enemies_97: -4284077940202082222
+      NES - Castlevania - Enemies & Bosses - Enemies_98: -2908498342368412520
+      NES - Castlevania - Enemies & Bosses - Enemies_99: -8582479942676838819
+      ZombieWalk1: -887238100897799045
+      ZombieWalk2: -5897637809300796016
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1445 @@
+fileFormatVersion: 2
+guid: 84654304810aa744a9115408c2e38c9c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6845152627204926869
+    second: NES - Castlevania - Stages - Level 1_ Entrance_0
+  - first:
+      213: 5289413103137064758
+    second: NES - Castlevania - Stages - Level 1_ Entrance_1
+  - first:
+      213: -1004494898254673528
+    second: NES - Castlevania - Stages - Level 1_ Entrance_2
+  - first:
+      213: 2524546707727593729
+    second: NES - Castlevania - Stages - Level 1_ Entrance_3
+  - first:
+      213: 6155439355088952662
+    second: NES - Castlevania - Stages - Level 1_ Entrance_4
+  - first:
+      213: -1326180779733702748
+    second: NES - Castlevania - Stages - Level 1_ Entrance_5
+  - first:
+      213: 6302440884511750580
+    second: NES - Castlevania - Stages - Level 1_ Entrance_6
+  - first:
+      213: 2507436085622287963
+    second: NES - Castlevania - Stages - Level 1_ Entrance_7
+  - first:
+      213: -2458917570744274051
+    second: NES - Castlevania - Stages - Level 1_ Entrance_8
+  - first:
+      213: 5046436252549157443
+    second: NES - Castlevania - Stages - Level 1_ Entrance_9
+  - first:
+      213: -9162534074221754916
+    second: NES - Castlevania - Stages - Level 1_ Entrance_10
+  - first:
+      213: -5126035203327122813
+    second: NES - Castlevania - Stages - Level 1_ Entrance_11
+  - first:
+      213: -2216508564232251105
+    second: NES - Castlevania - Stages - Level 1_ Entrance_12
+  - first:
+      213: 7066995836584742327
+    second: NES - Castlevania - Stages - Level 1_ Entrance_13
+  - first:
+      213: 1936673804269176495
+    second: NES - Castlevania - Stages - Level 1_ Entrance_14
+  - first:
+      213: -6107366296634283914
+    second: NES - Castlevania - Stages - Level 1_ Entrance_15
+  - first:
+      213: 8031706775817350044
+    second: NES - Castlevania - Stages - Level 1_ Entrance_16
+  - first:
+      213: -7747301878073993890
+    second: NES - Castlevania - Stages - Level 1_ Entrance_17
+  - first:
+      213: 5203995347127288786
+    second: NES - Castlevania - Stages - Level 1_ Entrance_18
+  - first:
+      213: -8383413114277450051
+    second: NES - Castlevania - Stages - Level 1_ Entrance_19
+  - first:
+      213: -8787798375467113441
+    second: NES - Castlevania - Stages - Level 1_ Entrance_20
+  - first:
+      213: -2287682757756734172
+    second: NES - Castlevania - Stages - Level 1_ Entrance_21
+  - first:
+      213: -2603300736054326278
+    second: NES - Castlevania - Stages - Level 1_ Entrance_22
+  - first:
+      213: 1741445474864741077
+    second: NES - Castlevania - Stages - Level 1_ Entrance_23
+  - first:
+      213: 7638183927044804677
+    second: NES - Castlevania - Stages - Level 1_ Entrance_24
+  - first:
+      213: -2463880103898844071
+    second: NES - Castlevania - Stages - Level 1_ Entrance_25
+  - first:
+      213: -7797415873270630475
+    second: NES - Castlevania - Stages - Level 1_ Entrance_26
+  - first:
+      213: 3500504030531705901
+    second: NES - Castlevania - Stages - Level 1_ Entrance_27
+  - first:
+      213: -6976234125548289409
+    second: NES - Castlevania - Stages - Level 1_ Entrance_28
+  - first:
+      213: -7796164781249641516
+    second: NES - Castlevania - Stages - Level 1_ Entrance_29
+  - first:
+      213: -4021555703471088892
+    second: NES - Castlevania - Stages - Level 1_ Entrance_30
+  - first:
+      213: -5000530225838996970
+    second: NES - Castlevania - Stages - Level 1_ Entrance_31
+  - first:
+      213: -1563550091473487760
+    second: NES - Castlevania - Stages - Level 1_ Entrance_32
+  - first:
+      213: 3051712730697600811
+    second: NES - Castlevania - Stages - Level 1_ Entrance_33
+  - first:
+      213: -2602320684611036739
+    second: NES - Castlevania - Stages - Level 1_ Entrance_34
+  - first:
+      213: 1563232058968194758
+    second: NES - Castlevania - Stages - Level 1_ Entrance_35
+  - first:
+      213: -3091446130679962532
+    second: NES - Castlevania - Stages - Level 1_ Entrance_36
+  - first:
+      213: 7351202907619682650
+    second: NES - Castlevania - Stages - Level 1_ Entrance_37
+  - first:
+      213: -1128195659256415840
+    second: NES - Castlevania - Stages - Level 1_ Entrance_38
+  - first:
+      213: -6783593687194147584
+    second: NES - Castlevania - Stages - Level 1_ Entrance_39
+  - first:
+      213: -8294181440390426583
+    second: NES - Castlevania - Stages - Level 1_ Entrance_40
+  - first:
+      213: -7363296592726789657
+    second: NES - Castlevania - Stages - Level 1_ Entrance_41
+  - first:
+      213: -5787767566999507444
+    second: NES - Castlevania - Stages - Level 1_ Entrance_42
+  - first:
+      213: -7263995006778799285
+    second: NES - Castlevania - Stages - Level 1_ Entrance_43
+  - first:
+      213: 2589908805647199670
+    second: NES - Castlevania - Stages - Level 1_ Entrance_44
+  - first:
+      213: -5900016293070124244
+    second: NES - Castlevania - Stages - Level 1_ Entrance_45
+  - first:
+      213: -1579815580521005079
+    second: NES - Castlevania - Stages - Level 1_ Entrance_46
+  - first:
+      213: -1324304368235872333
+    second: NES - Castlevania - Stages - Level 1_ Entrance_47
+  - first:
+      213: -3324691263020374438
+    second: NES - Castlevania - Stages - Level 1_ Entrance_48
+  - first:
+      213: 6583733772529859102
+    second: NES - Castlevania - Stages - Level 1_ Entrance_49
+  - first:
+      213: -8561896314531541348
+    second: NES - Castlevania - Stages - Level 1_ Entrance_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59da1e91c0edefe50800000000000000
+      internalID: 6845152627204926869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 402
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63708ca5135c76940800000000000000
+      internalID: 5289413103137064758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88986da46315f02f0800000000000000
+      internalID: -1004494898254673528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_3
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 402
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1013cf4eaddf80320800000000000000
+      internalID: 2524546707727593729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d59840b738c6550800000000000000
+      internalID: 6155439355088952662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_5
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7a5047b95789de0800000000000000
+      internalID: -1326180779733702748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_6
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9b83bb794c67750800000000000000
+      internalID: 6302440884511750580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_7
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 402
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e238cb5d33cc220800000000000000
+      internalID: 2507436085622287963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_8
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7332df4f7b20edd0800000000000000
+      internalID: -2458917570744274051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 402
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34298d6d80b880640800000000000000
+      internalID: 5046436252549157443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_10
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5899ffdc328d080800000000000000
+      internalID: -9162534074221754916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_11
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3822a87342aacd8b0800000000000000
+      internalID: -5126035203327122813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19535354316d31e0800000000000000
+      internalID: -2216508564232251105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_13
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 207
+        width: 1538
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd4cc45543031260800000000000000
+      internalID: 7066995836584742327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_14
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6c445609270ea10800000000000000
+      internalID: 1936673804269176495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_15
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678abef16b64e3ba0800000000000000
+      internalID: -6107366296634283914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_16
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 402
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9be0b042ca567f60800000000000000
+      internalID: 8031706775817350044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_17
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55dea52dfd0c7490800000000000000
+      internalID: -7747301878073993890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_18
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 402
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3ce4e323e483840800000000000000
+      internalID: 5203995347127288786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_19
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe2426903228ab80800000000000000
+      internalID: -8383413114277450051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_20
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f142780ffe77b0680800000000000000
+      internalID: -8787798375467113441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_21
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425bf1907a48040e0800000000000000
+      internalID: -2287682757756734172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_22
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb08fff5c73fdbd0800000000000000
+      internalID: -2603300736054326278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_23
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 402
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da360dce6bda2810800000000000000
+      internalID: 1741445474864741077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_24
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5409a9410d7400a60800000000000000
+      internalID: 7638183927044804677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_25
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954f4f5891a8ecdd0800000000000000
+      internalID: -2463880103898844071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_26
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 401
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b736b363930ac390800000000000000
+      internalID: -7797415873270630475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_27
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 401
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c5aaa8ed9449030800000000000000
+      internalID: 3500504030531705901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_28
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 402
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f728cb446007f2f90800000000000000
+      internalID: -6976234125548289409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_29
+      rect:
+        serializedVersion: 2
+        x: 2354
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d34433ff657ec390800000000000000
+      internalID: -7796164781249641516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_30
+      rect:
+        serializedVersion: 2
+        x: 2831
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bd82215609038c0800000000000000
+      internalID: -4021555703471088892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_31
+      rect:
+        serializedVersion: 2
+        x: 2839
+        y: 402
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6124348e04c8a9ab0800000000000000
+      internalID: -5000530225838996970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_32
+      rect:
+        serializedVersion: 2
+        x: 2846
+        y: 402
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0787131d9772d4ae0800000000000000
+      internalID: -1563550091473487760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_33
+      rect:
+        serializedVersion: 2
+        x: 2854
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f84c55f8cd95a20800000000000000
+      internalID: 3051712730697600811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_34
+      rect:
+        serializedVersion: 2
+        x: 2861
+        y: 402
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db99b120023b2ebd0800000000000000
+      internalID: -2602320684611036739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_35
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 402
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce3d487647b1b510800000000000000
+      internalID: 1563232058968194758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_36
+      rect:
+        serializedVersion: 2
+        x: 2875
+        y: 402
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54a0929f1af815d0800000000000000
+      internalID: -3091446130679962532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_37
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a596d7c9818b40660800000000000000
+      internalID: 7351202907619682650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_38
+      rect:
+        serializedVersion: 2
+        x: 2895
+        y: 402
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a932ec7608d750f0800000000000000
+      internalID: -1128195659256415840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_39
+      rect:
+        serializedVersion: 2
+        x: 2902
+        y: 402
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005e5368b75dbd1a0800000000000000
+      internalID: -6783593687194147584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 207
+        width: 770
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92014e6ace525ec80800000000000000
+      internalID: -8294181440390426583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_41
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 207
+        width: 514
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1fca6e2c050d990800000000000000
+      internalID: -7363296592726789657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_42
+      rect:
+        serializedVersion: 2
+        x: 2831
+        y: 207
+        width: 770
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ea77e0018bdafa0800000000000000
+      internalID: -5787767566999507444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_43
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 195
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b0db2170b113b90800000000000000
+      internalID: -7263995006778799285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_44
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 195
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bde149365431f320800000000000000
+      internalID: 2589908805647199670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_45
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 194
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bc98ae07eee1ea0800000000000000
+      internalID: -5900016293070124244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_46
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 194
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9effa68891e531ae0800000000000000
+      internalID: -1579815580521005079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_47
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 195
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf7dcc81302f9de0800000000000000
+      internalID: -1324304368235872333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_48
+      rect:
+        serializedVersion: 2
+        x: 2354
+        y: 195
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5663d749e25cd1d0800000000000000
+      internalID: -3324691263020374438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_49
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 0
+        width: 514
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a7267ebfe1e5b50800000000000000
+      internalID: 6583733772529859102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Stages - Level 1_ Entrance_50
+      rect:
+        serializedVersion: 2
+        x: 3375
+        y: 0
+        width: 226
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e0f903aa80e2980800000000000000
+      internalID: -8561896314531541348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NES - Castlevania - Stages - Level 1_ Entrance_0: 6845152627204926869
+      NES - Castlevania - Stages - Level 1_ Entrance_1: 5289413103137064758
+      NES - Castlevania - Stages - Level 1_ Entrance_10: -9162534074221754916
+      NES - Castlevania - Stages - Level 1_ Entrance_11: -5126035203327122813
+      NES - Castlevania - Stages - Level 1_ Entrance_12: -2216508564232251105
+      NES - Castlevania - Stages - Level 1_ Entrance_13: 7066995836584742327
+      NES - Castlevania - Stages - Level 1_ Entrance_14: 1936673804269176495
+      NES - Castlevania - Stages - Level 1_ Entrance_15: -6107366296634283914
+      NES - Castlevania - Stages - Level 1_ Entrance_16: 8031706775817350044
+      NES - Castlevania - Stages - Level 1_ Entrance_17: -7747301878073993890
+      NES - Castlevania - Stages - Level 1_ Entrance_18: 5203995347127288786
+      NES - Castlevania - Stages - Level 1_ Entrance_19: -8383413114277450051
+      NES - Castlevania - Stages - Level 1_ Entrance_2: -1004494898254673528
+      NES - Castlevania - Stages - Level 1_ Entrance_20: -8787798375467113441
+      NES - Castlevania - Stages - Level 1_ Entrance_21: -2287682757756734172
+      NES - Castlevania - Stages - Level 1_ Entrance_22: -2603300736054326278
+      NES - Castlevania - Stages - Level 1_ Entrance_23: 1741445474864741077
+      NES - Castlevania - Stages - Level 1_ Entrance_24: 7638183927044804677
+      NES - Castlevania - Stages - Level 1_ Entrance_25: -2463880103898844071
+      NES - Castlevania - Stages - Level 1_ Entrance_26: -7797415873270630475
+      NES - Castlevania - Stages - Level 1_ Entrance_27: 3500504030531705901
+      NES - Castlevania - Stages - Level 1_ Entrance_28: -6976234125548289409
+      NES - Castlevania - Stages - Level 1_ Entrance_29: -7796164781249641516
+      NES - Castlevania - Stages - Level 1_ Entrance_3: 2524546707727593729
+      NES - Castlevania - Stages - Level 1_ Entrance_30: -4021555703471088892
+      NES - Castlevania - Stages - Level 1_ Entrance_31: -5000530225838996970
+      NES - Castlevania - Stages - Level 1_ Entrance_32: -1563550091473487760
+      NES - Castlevania - Stages - Level 1_ Entrance_33: 3051712730697600811
+      NES - Castlevania - Stages - Level 1_ Entrance_34: -2602320684611036739
+      NES - Castlevania - Stages - Level 1_ Entrance_35: 1563232058968194758
+      NES - Castlevania - Stages - Level 1_ Entrance_36: -3091446130679962532
+      NES - Castlevania - Stages - Level 1_ Entrance_37: 7351202907619682650
+      NES - Castlevania - Stages - Level 1_ Entrance_38: -1128195659256415840
+      NES - Castlevania - Stages - Level 1_ Entrance_39: -6783593687194147584
+      NES - Castlevania - Stages - Level 1_ Entrance_4: 6155439355088952662
+      NES - Castlevania - Stages - Level 1_ Entrance_40: -8294181440390426583
+      NES - Castlevania - Stages - Level 1_ Entrance_41: -7363296592726789657
+      NES - Castlevania - Stages - Level 1_ Entrance_42: -5787767566999507444
+      NES - Castlevania - Stages - Level 1_ Entrance_43: -7263995006778799285
+      NES - Castlevania - Stages - Level 1_ Entrance_44: 2589908805647199670
+      NES - Castlevania - Stages - Level 1_ Entrance_45: -5900016293070124244
+      NES - Castlevania - Stages - Level 1_ Entrance_46: -1579815580521005079
+      NES - Castlevania - Stages - Level 1_ Entrance_47: -1324304368235872333
+      NES - Castlevania - Stages - Level 1_ Entrance_48: -3324691263020374438
+      NES - Castlevania - Stages - Level 1_ Entrance_49: 6583733772529859102
+      NES - Castlevania - Stages - Level 1_ Entrance_5: -1326180779733702748
+      NES - Castlevania - Stages - Level 1_ Entrance_50: -8561896314531541348
+      NES - Castlevania - Stages - Level 1_ Entrance_6: 6302440884511750580
+      NES - Castlevania - Stages - Level 1_ Entrance_7: 2507436085622287963
+      NES - Castlevania - Stages - Level 1_ Entrance_8: -2458917570744274051
+      NES - Castlevania - Stages - Level 1_ Entrance_9: 5046436252549157443
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
