@@ -8,8 +8,8 @@ public class ZombieEnemy : MonoBehaviour
     public int contactDamage = 2;
     public float moveSpeed = 2.5f;
     public int scoreValue = 100;
+    public float activationDistance = 14f;
     public LayerMask groundLayer;
-    public LayerMask wallLayer;
 
     [Header("Detection")]
     public Transform wallCheck;
@@ -17,33 +17,58 @@ public class ZombieEnemy : MonoBehaviour
     public float checkDistance = 0.3f;
 
     private Rigidbody2D rb;
-    private int moveDirection = -1; 
+    private Transform player;
+    private int moveDirection = -1;
+    private float turnCooldown = 0f;
+    private bool hasActivated = false;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         rb.freezeRotation = true;
         UpdateFacing();
+
+        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+        if (playerObj != null) player = playerObj.transform;
     }
 
     void FixedUpdate()
     {
+        if (player == null) return;
+
+        if (!hasActivated)
+        {
+            bool sameFloor = Mathf.Abs(player.position.y - transform.position.y) < 6f;
+            bool withinX = Mathf.Abs(player.position.x - transform.position.x) <= activationDistance;
+
+            if (sameFloor && withinX)
+            {
+                hasActivated = true;
+            }
+            else
+            {
+                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+                return;
+            }
+        }
+
+        if (turnCooldown > 0f) turnCooldown -= Time.fixedDeltaTime;
+
         rb.linearVelocity = new Vector2(moveDirection * moveSpeed, rb.linearVelocity.y);
 
-
-        bool hitWall = wallCheck != null && Physics2D.Raycast(wallCheck.position, Vector2.right * moveDirection, checkDistance, groundLayer | wallLayer);
+        bool hitWall = wallCheck != null && Physics2D.Raycast(wallCheck.position, Vector2.right * moveDirection, checkDistance, groundLayer);
         bool atLedge = ledgeCheck != null && !Physics2D.Raycast(ledgeCheck.position, Vector2.down, checkDistance + 0.5f, groundLayer);
 
-        if (hitWall || atLedge)
+        if ((hitWall || atLedge) && turnCooldown <= 0f)
         {
             moveDirection *= -1;
             UpdateFacing();
+            turnCooldown = 0.25f;
         }
     }
 
     void UpdateFacing()
     {
-      
         float scaleX = (moveDirection < 0) ? 1f : -1f;
         transform.localScale = new Vector3(scaleX, 1f, 1f);
     }
@@ -55,15 +80,14 @@ public class ZombieEnemy : MonoBehaviour
             health -= 1;
             if (health <= 0)
             {
-                PlayerController player = Object.FindAnyObjectByType<PlayerController>();
-                if (player != null) player.score += scoreValue;
+                if (GameManager.Instance != null) GameManager.Instance.AddScore(scoreValue);
                 Destroy(gameObject);
             }
         }
         else if (collision.CompareTag("Player"))
         {
-            PlayerController player = collision.GetComponent<PlayerController>();
-            if (player != null) player.TakeDamage(contactDamage);
+            PlayerController pc = collision.GetComponent<PlayerController>();
+            if (pc != null) pc.TakeDamage(contactDamage);
         }
     }
 }

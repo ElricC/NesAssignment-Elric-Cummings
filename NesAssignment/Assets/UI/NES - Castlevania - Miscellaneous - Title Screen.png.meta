@@ -1,0 +1,1665 @@
+fileFormatVersion: 2
+guid: b23f5af726f92964684e654e57e727a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8987801592526851329
+    second: NES - Castlevania - Miscellaneous - Title Screen_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TitleLogo
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 278
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff23fbd221ae44380800000000000000
+      internalID: -8987801592526851329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_1
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 278
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda99a9ebf669c544bc40ffe4750cff2
+      internalID: 1665364029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_2
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 509
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24fffae6922ff0e48b978a040f63f1d7
+      internalID: -238969773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PushStartText
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 510
+        width: 112
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bee885afd78f0f4c8c64b48fd7cff91
+      internalID: -2140842572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_4
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 501
+        width: 112
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fe50a6b485133c43873731ff54e6327
+      internalID: 405294577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_5
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 430
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dedf649a3f558445beff4c6bc864372
+      internalID: -690122628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_6
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 398
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e7e97b5f89a1124494bfff68ec957a6
+      internalID: -735314254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_7
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 376
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c31463eb2c0e7b4384f33b7ae18500f
+      internalID: -1851943792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 376
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba3a9442641b20c4d81dce4d84065b1b
+      internalID: -2089636304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_9
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 376
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941cb7935237f364399b1a6aac025738
+      internalID: -871981267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_10
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 376
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d8e0caa2f74df4e867cae5c2038b1c
+      internalID: -1679576485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_11
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 376
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf73343fc23e8345b501c8a5d1a173d
+      internalID: -2048333514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_12
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 376
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f3cef5662ded54f9844852478ae825
+      internalID: 1171027273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_13
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 360
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 158c376a9f2ba764fa0aeede3ae67a96
+      internalID: -32136868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_14
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 360
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf8619098ba5ff940a8fb6215062a0d7
+      internalID: -1751212230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_15
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 360
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a24c0629cd4b5e44ebc99676c9d58318
+      internalID: -209758236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 266
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9a38c7be348794fbd8a9354c780caa
+      internalID: -197819597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_17
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 266
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f53a35aaaed9fe48b158b1e14929f6d
+      internalID: 2019163149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 266
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f83e3d00000c64891cc772e5095a61
+      internalID: 567309521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_19
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 266
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4121717bb9377489db9c10fa261fee
+      internalID: 1580991184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_20
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 266
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcca2c6904a84884399ef31ff204f57a
+      internalID: 970488895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_21
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 266
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b19adeb9735c41418a77e1d1b2f0abd
+      internalID: -801236113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 266
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c83f5d4dc3e944b8d4405a47a77e9a
+      internalID: 482871921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_23
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 266
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56394b3e7b9a5bf4dbbaba2d4588e3e7
+      internalID: -182474861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_24
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 266
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20464e65818e4cc4c97578a6ea07c79e
+      internalID: 544246880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_25
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 266
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b052e987ee22e1049bf26ea5c3565341
+      internalID: -1871639432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed54e7ed393c4948a61e6a1250acadd
+      internalID: -117644668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_27
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fc3ab5742f8e994a95c3092cd40befc
+      internalID: 1142717620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_28
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b2de4cfd76646640b15621b24ff1985
+      internalID: 417263239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_29
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5a5d917a08d6045b57a36d25208447
+      internalID: 175665759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_30
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baba0c556e744554da9ef6be233e77a4
+      internalID: -410882294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_31
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e609ef4695b782f41bb7e561194ac027
+      internalID: 65266075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_32
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca5fac7c52952d94d96a19fec46fac2c
+      internalID: -338383436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_33
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 661ff5d2ef8cf22469bbfa1edded99ca
+      internalID: 239893907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_34
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8446032a43af844469008bdc337cc88f
+      internalID: -1169908735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_35
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 207
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc318a551a7562a44b52673c677c8ef3
+      internalID: 730537024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_36
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 341126e8e3dbdb344bc78dc13e07ec2e
+      internalID: 1191686174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_37
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c67fa3986648a4f8fdc3bed74dda84
+      internalID: -639748802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_38
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0460a61df8c33d14fba7967a5848a4ef
+      internalID: 255391497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_39
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14bca303a1e0eba4c835fcac967c9ed1
+      internalID: 1891029074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_40
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262e826c3b4d2e54292ba3b0ed158738
+      internalID: -9170139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_41
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1956b8e24a791d54b971c1248cf8afb6
+      internalID: -1174382098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_42
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f266153769b501e46829077a1b19f0d8
+      internalID: -1866470726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_43
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e734441040bdd234bb2a5c9906cc447c
+      internalID: 1804119725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_44
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11ff33803c2fa24c99b22cbd60dd9e5
+      internalID: -1007084296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_45
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 150
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53047f1f521d2514db90e82375ee7041
+      internalID: -1546809422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_46
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc368c780cb2bb45bc443acdb4d7d80
+      internalID: 2140283419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_47
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dac077100374cf41baa2c00a5180580
+      internalID: 1337768946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_48
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f419f2d5c9112b14994c2a90378d6a9e
+      internalID: 138465393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_49
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf1ff0b735189f447b0616a1cc5cc7d0
+      internalID: -436280808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_50
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab389431394aee14ea71bb5977ea48f5
+      internalID: -1570511472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_51
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0e306e77a17c434c91f604852a41335
+      internalID: -370283487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_52
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc2050c68589f644b97a9212ef78e45b
+      internalID: 1681009053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_53
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1947855ec201afc40aa443bfc556d671
+      internalID: 997451429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_54
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc09e83cee9153442ad77391947f9c29
+      internalID: 328295916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_55
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 93
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d256114a31a88e34b8e795f0d59ad233
+      internalID: -846171112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_56
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d86614a15d8926499c895b451459216
+      internalID: -528964997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_57
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab1457a96b48043448908981521d16c9
+      internalID: 1330055061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_58
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5159b5ad26011243b8239283c383b09
+      internalID: -104823130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_59
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b22df414b625a64780de787966b08d9
+      internalID: -1341182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_60
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7117d370cb99c5a44851ae2e01be3c12
+      internalID: 332360435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_61
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e7259b037b36d246bd12e6beab792ec
+      internalID: -1497887845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_62
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d08fa5e61a85b48ae419bd144b9d54
+      internalID: -569813460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_63
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc3f4997e0f03d7449bbbe7042c52e59
+      internalID: 509972129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_64
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1354dd1bafbfbc44c8e1a41591c64de1
+      internalID: -78956046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_65
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 36
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20e333806033257459d95ece7aea9020
+      internalID: -338604926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Title Screen_66
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1
+        width: 224
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff51b67c95aa7248b2c2115ee81b641
+      internalID: -717054362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b583afea591b2c044b36b34e4aff4695
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NES - Castlevania - Miscellaneous - Title Screen_1: 1665364029
+      NES - Castlevania - Miscellaneous - Title Screen_10: -1679576485
+      NES - Castlevania - Miscellaneous - Title Screen_11: -2048333514
+      NES - Castlevania - Miscellaneous - Title Screen_12: 1171027273
+      NES - Castlevania - Miscellaneous - Title Screen_13: -32136868
+      NES - Castlevania - Miscellaneous - Title Screen_14: -1751212230
+      NES - Castlevania - Miscellaneous - Title Screen_15: -209758236
+      NES - Castlevania - Miscellaneous - Title Screen_16: -197819597
+      NES - Castlevania - Miscellaneous - Title Screen_17: 2019163149
+      NES - Castlevania - Miscellaneous - Title Screen_18: 567309521
+      NES - Castlevania - Miscellaneous - Title Screen_19: 1580991184
+      NES - Castlevania - Miscellaneous - Title Screen_2: -238969773
+      NES - Castlevania - Miscellaneous - Title Screen_20: 970488895
+      NES - Castlevania - Miscellaneous - Title Screen_21: -801236113
+      NES - Castlevania - Miscellaneous - Title Screen_22: 482871921
+      NES - Castlevania - Miscellaneous - Title Screen_23: -182474861
+      NES - Castlevania - Miscellaneous - Title Screen_24: 544246880
+      NES - Castlevania - Miscellaneous - Title Screen_25: -1871639432
+      NES - Castlevania - Miscellaneous - Title Screen_26: -117644668
+      NES - Castlevania - Miscellaneous - Title Screen_27: 1142717620
+      NES - Castlevania - Miscellaneous - Title Screen_28: 417263239
+      NES - Castlevania - Miscellaneous - Title Screen_29: 175665759
+      NES - Castlevania - Miscellaneous - Title Screen_30: -410882294
+      NES - Castlevania - Miscellaneous - Title Screen_31: 65266075
+      NES - Castlevania - Miscellaneous - Title Screen_32: -338383436
+      NES - Castlevania - Miscellaneous - Title Screen_33: 239893907
+      NES - Castlevania - Miscellaneous - Title Screen_34: -1169908735
+      NES - Castlevania - Miscellaneous - Title Screen_35: 730537024
+      NES - Castlevania - Miscellaneous - Title Screen_36: 1191686174
+      NES - Castlevania - Miscellaneous - Title Screen_37: -639748802
+      NES - Castlevania - Miscellaneous - Title Screen_38: 255391497
+      NES - Castlevania - Miscellaneous - Title Screen_39: 1891029074
+      NES - Castlevania - Miscellaneous - Title Screen_4: 405294577
+      NES - Castlevania - Miscellaneous - Title Screen_40: -9170139
+      NES - Castlevania - Miscellaneous - Title Screen_41: -1174382098
+      NES - Castlevania - Miscellaneous - Title Screen_42: -1866470726
+      NES - Castlevania - Miscellaneous - Title Screen_43: 1804119725
+      NES - Castlevania - Miscellaneous - Title Screen_44: -1007084296
+      NES - Castlevania - Miscellaneous - Title Screen_45: -1546809422
+      NES - Castlevania - Miscellaneous - Title Screen_46: 2140283419
+      NES - Castlevania - Miscellaneous - Title Screen_47: 1337768946
+      NES - Castlevania - Miscellaneous - Title Screen_48: 138465393
+      NES - Castlevania - Miscellaneous - Title Screen_49: -436280808
+      NES - Castlevania - Miscellaneous - Title Screen_5: -690122628
+      NES - Castlevania - Miscellaneous - Title Screen_50: -1570511472
+      NES - Castlevania - Miscellaneous - Title Screen_51: -370283487
+      NES - Castlevania - Miscellaneous - Title Screen_52: 1681009053
+      NES - Castlevania - Miscellaneous - Title Screen_53: 997451429
+      NES - Castlevania - Miscellaneous - Title Screen_54: 328295916
+      NES - Castlevania - Miscellaneous - Title Screen_55: -846171112
+      NES - Castlevania - Miscellaneous - Title Screen_56: -528964997
+      NES - Castlevania - Miscellaneous - Title Screen_57: 1330055061
+      NES - Castlevania - Miscellaneous - Title Screen_58: -104823130
+      NES - Castlevania - Miscellaneous - Title Screen_59: -1341182
+      NES - Castlevania - Miscellaneous - Title Screen_6: -735314254
+      NES - Castlevania - Miscellaneous - Title Screen_60: 332360435
+      NES - Castlevania - Miscellaneous - Title Screen_61: -1497887845
+      NES - Castlevania - Miscellaneous - Title Screen_62: -569813460
+      NES - Castlevania - Miscellaneous - Title Screen_63: 509972129
+      NES - Castlevania - Miscellaneous - Title Screen_64: -78956046
+      NES - Castlevania - Miscellaneous - Title Screen_65: -338604926
+      NES - Castlevania - Miscellaneous - Title Screen_66: -717054362
+      NES - Castlevania - Miscellaneous - Title Screen_7: -1851943792
+      NES - Castlevania - Miscellaneous - Title Screen_8: -2089636304
+      NES - Castlevania - Miscellaneous - Title Screen_9: -871981267
+      PushStartText: -2140842572
+      TitleLogo: -8987801592526851329
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

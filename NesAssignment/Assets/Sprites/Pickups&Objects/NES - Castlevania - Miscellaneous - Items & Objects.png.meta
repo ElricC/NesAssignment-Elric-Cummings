@@ -1,0 +1,1993 @@
+fileFormatVersion: 2
+guid: 58b86b01d211c014aa7f41251492972c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2226380381169595552
+    second: NES - Castlevania - Miscellaneous - Items & Objects_0
+  - first:
+      213: -7428528333482701458
+    second: NES - Castlevania - Miscellaneous - Items & Objects_1
+  - first:
+      213: 5802596390416010120
+    second: NES - Castlevania - Miscellaneous - Items & Objects_2
+  - first:
+      213: -6353328189923320225
+    second: NES - Castlevania - Miscellaneous - Items & Objects_3
+  - first:
+      213: -4512209968491649056
+    second: NES - Castlevania - Miscellaneous - Items & Objects_4
+  - first:
+      213: -7075496508862307438
+    second: NES - Castlevania - Miscellaneous - Items & Objects_5
+  - first:
+      213: -7216139471127275659
+    second: NES - Castlevania - Miscellaneous - Items & Objects_6
+  - first:
+      213: 7207370706939007511
+    second: NES - Castlevania - Miscellaneous - Items & Objects_7
+  - first:
+      213: 580705779589767937
+    second: NES - Castlevania - Miscellaneous - Items & Objects_8
+  - first:
+      213: -6637148753764840521
+    second: NES - Castlevania - Miscellaneous - Items & Objects_9
+  - first:
+      213: 3189258443133216705
+    second: NES - Castlevania - Miscellaneous - Items & Objects_10
+  - first:
+      213: -3493079569947192432
+    second: NES - Castlevania - Miscellaneous - Items & Objects_11
+  - first:
+      213: 7035725313874535520
+    second: NES - Castlevania - Miscellaneous - Items & Objects_12
+  - first:
+      213: 603361257987160926
+    second: NES - Castlevania - Miscellaneous - Items & Objects_13
+  - first:
+      213: -5910039601542960592
+    second: NES - Castlevania - Miscellaneous - Items & Objects_14
+  - first:
+      213: -2627288995300854007
+    second: NES - Castlevania - Miscellaneous - Items & Objects_15
+  - first:
+      213: 2297928309397080532
+    second: NES - Castlevania - Miscellaneous - Items & Objects_16
+  - first:
+      213: 6604694480135184587
+    second: NES - Castlevania - Miscellaneous - Items & Objects_17
+  - first:
+      213: 3085307252720252586
+    second: NES - Castlevania - Miscellaneous - Items & Objects_18
+  - first:
+      213: 6653632164687703966
+    second: NES - Castlevania - Miscellaneous - Items & Objects_19
+  - first:
+      213: 7563074553796671694
+    second: NES - Castlevania - Miscellaneous - Items & Objects_20
+  - first:
+      213: -792091857192056948
+    second: NES - Castlevania - Miscellaneous - Items & Objects_21
+  - first:
+      213: 4315877641500645025
+    second: NES - Castlevania - Miscellaneous - Items & Objects_22
+  - first:
+      213: -312338303566690434
+    second: NES - Castlevania - Miscellaneous - Items & Objects_23
+  - first:
+      213: -8156267132686837447
+    second: NES - Castlevania - Miscellaneous - Items & Objects_24
+  - first:
+      213: -5233724979009421737
+    second: NES - Castlevania - Miscellaneous - Items & Objects_25
+  - first:
+      213: -2035494245710062652
+    second: NES - Castlevania - Miscellaneous - Items & Objects_26
+  - first:
+      213: -7918542818316798296
+    second: NES - Castlevania - Miscellaneous - Items & Objects_27
+  - first:
+      213: 5273219630348411185
+    second: NES - Castlevania - Miscellaneous - Items & Objects_28
+  - first:
+      213: -7870795804868598379
+    second: NES - Castlevania - Miscellaneous - Items & Objects_29
+  - first:
+      213: 4756738240587522207
+    second: NES - Castlevania - Miscellaneous - Items & Objects_30
+  - first:
+      213: 4796063599801480469
+    second: NES - Castlevania - Miscellaneous - Items & Objects_31
+  - first:
+      213: -7506428767728875395
+    second: NES - Castlevania - Miscellaneous - Items & Objects_32
+  - first:
+      213: 2354958945125868577
+    second: NES - Castlevania - Miscellaneous - Items & Objects_33
+  - first:
+      213: -1734440145323795269
+    second: NES - Castlevania - Miscellaneous - Items & Objects_34
+  - first:
+      213: 6549278089725504677
+    second: NES - Castlevania - Miscellaneous - Items & Objects_35
+  - first:
+      213: 9138371567824669530
+    second: NES - Castlevania - Miscellaneous - Items & Objects_36
+  - first:
+      213: -2915838016201175948
+    second: NES - Castlevania - Miscellaneous - Items & Objects_37
+  - first:
+      213: 8469817824699927371
+    second: NES - Castlevania - Miscellaneous - Items & Objects_38
+  - first:
+      213: -5565619096667103831
+    second: NES - Castlevania - Miscellaneous - Items & Objects_39
+  - first:
+      213: -864762195128473497
+    second: NES - Castlevania - Miscellaneous - Items & Objects_40
+  - first:
+      213: -44781130227856746
+    second: NES - Castlevania - Miscellaneous - Items & Objects_41
+  - first:
+      213: 9018862785942608990
+    second: NES - Castlevania - Miscellaneous - Items & Objects_42
+  - first:
+      213: 8341095890102006144
+    second: NES - Castlevania - Miscellaneous - Items & Objects_43
+  - first:
+      213: -5743747708923623751
+    second: NES - Castlevania - Miscellaneous - Items & Objects_44
+  - first:
+      213: -146772175975996927
+    second: NES - Castlevania - Miscellaneous - Items & Objects_45
+  - first:
+      213: 7694541246086586018
+    second: NES - Castlevania - Miscellaneous - Items & Objects_46
+  - first:
+      213: 7218613594007756502
+    second: NES - Castlevania - Miscellaneous - Items & Objects_47
+  - first:
+      213: 1740349427589128762
+    second: NES - Castlevania - Miscellaneous - Items & Objects_48
+  - first:
+      213: 8528488431994881029
+    second: NES - Castlevania - Miscellaneous - Items & Objects_49
+  - first:
+      213: 2807211032319894594
+    second: NES - Castlevania - Miscellaneous - Items & Objects_50
+  - first:
+      213: -945238703620446224
+    second: NES - Castlevania - Miscellaneous - Items & Objects_51
+  - first:
+      213: -8562384783721773011
+    second: NES - Castlevania - Miscellaneous - Items & Objects_52
+  - first:
+      213: -556632907578499005
+    second: NES - Castlevania - Miscellaneous - Items & Objects_53
+  - first:
+      213: 2070183153570800790
+    second: NES - Castlevania - Miscellaneous - Items & Objects_54
+  - first:
+      213: -1449752994574054866
+    second: NES - Castlevania - Miscellaneous - Items & Objects_55
+  - first:
+      213: 2287655762507941621
+    second: NES - Castlevania - Miscellaneous - Items & Objects_56
+  - first:
+      213: -6764240406601858989
+    second: NES - Castlevania - Miscellaneous - Items & Objects_57
+  - first:
+      213: -5047975919945472999
+    second: NES - Castlevania - Miscellaneous - Items & Objects_58
+  - first:
+      213: 7499839648697697024
+    second: NES - Castlevania - Miscellaneous - Items & Objects_59
+  - first:
+      213: 3969339024752929530
+    second: NES - Castlevania - Miscellaneous - Items & Objects_60
+  - first:
+      213: -1607678370824616194
+    second: NES - Castlevania - Miscellaneous - Items & Objects_61
+  - first:
+      213: 7522789576725300128
+    second: NES - Castlevania - Miscellaneous - Items & Objects_62
+  - first:
+      213: 2318538681714315925
+    second: NES - Castlevania - Miscellaneous - Items & Objects_63
+  - first:
+      213: 1282114467831658637
+    second: NES - Castlevania - Miscellaneous - Items & Objects_64
+  - first:
+      213: 7154589153670873232
+    second: NES - Castlevania - Miscellaneous - Items & Objects_65
+  - first:
+      213: -1369625310650494870
+    second: NES - Castlevania - Miscellaneous - Items & Objects_66
+  - first:
+      213: 5257770841698623020
+    second: NES - Castlevania - Miscellaneous - Items & Objects_67
+  - first:
+      213: 1177107414109748402
+    second: NES - Castlevania - Miscellaneous - Items & Objects_68
+  - first:
+      213: 4385916011727782172
+    second: NES - Castlevania - Miscellaneous - Items & Objects_69
+  - first:
+      213: 436694357125969544
+    second: NES - Castlevania - Miscellaneous - Items & Objects_70
+  - first:
+      213: -2142291568646701128
+    second: NES - Castlevania - Miscellaneous - Items & Objects_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 118
+        width: 16
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bcc75d6de4a11e0800000000000000
+      internalID: -2226380381169595552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 126
+        width: 8
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dc6d6b6d098e890800000000000000
+      internalID: -7428528333482701458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartItem
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 119
+        width: 12
+        height: 10
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bc5b17ca6f68050800000000000000
+      internalID: 5802596390416010120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoneyBagItem
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 119
+        width: 15
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e15223ca174d7a0800000000000000
+      internalID: -6353328189923320225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_4
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 119
+        width: 15
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7241cb0f86161c0800000000000000
+      internalID: -4512209968491649056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_5
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 119
+        width: 15
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293eebba969cecd90800000000000000
+      internalID: -7075496508862307438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StageOrb
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 119
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57798cd326f1bdb90800000000000000
+      internalID: -7216139471127275659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_7
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 118
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712d7afb879b50460800000000000000
+      internalID: 7207370706939007511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Candle1
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 118
+        width: 8
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103e67f64d41f0800800000000000000
+      internalID: 580705779589767937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Candle2
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 118
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb8b62af5c14e3a0800000000000000
+      internalID: -6637148753764840521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brazier1
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 102
+        width: 16
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7eed718a5824c20800000000000000
+      internalID: 3189258443133216705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brazier2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 102
+        width: 16
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0939f1563a6168fc0800000000000000
+      internalID: -3493079569947192432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_12
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 86
+        width: 16
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06427b665eae3a160800000000000000
+      internalID: 7035725313874535520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_13
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 86
+        width: 24
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bbe8d0ed19f5800800000000000000
+      internalID: 603361257987160926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 104
+        width: 16
+        height: 9
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a6a8d8b425bfda0800000000000000
+      internalID: -5910039601542960592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 103
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907bcc8249ef98bd0800000000000000
+      internalID: -2627288995300854007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_16
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 101
+        width: 16
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d94de85f91e3ef10800000000000000
+      internalID: 2297928309397080532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_17
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 102
+        width: 14
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0e072f2a698ab50800000000000000
+      internalID: 6604694480135184587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_18
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 102
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6b355899631da20800000000000000
+      internalID: 3085307252720252586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 102
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fe25a8333765c50800000000000000
+      internalID: 6653632164687703966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_20
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 101
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8b8dc5c3075f860800000000000000
+      internalID: 7563074553796671694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_21
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 102
+        width: 14
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87869e07ace105f0800000000000000
+      internalID: -792091857192056948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_22
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 102
+        width: 14
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a652b339d315eb30800000000000000
+      internalID: 4315877641500645025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PorkChopItem
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 85
+        width: 16
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77c82eb7f95aabf0800000000000000
+      internalID: -312338303566690434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_24
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 84
+        width: 13
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939d10fa14e1fce80800000000000000
+      internalID: -8156267132686837447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeedItem
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 84
+        width: 16
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75efd0e6cd21e57b0800000000000000
+      internalID: -5233724979009421737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_26
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 86
+        width: 16
+        height: 11
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb991e94c870c3e0800000000000000
+      internalID: -2035494245710062652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_27
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 84
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6b18fc24fab1290800000000000000
+      internalID: -7918542818316798296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_28
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 84
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131a889a05d3e2940800000000000000
+      internalID: 5273219630348411185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_29
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 84
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5952c2faae055c290800000000000000
+      internalID: -7870795804868598379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_30
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 84
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f906cbf3a34530240800000000000000
+      internalID: 4756738240587522207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_31
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 84
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5153952fe6a0f8240800000000000000
+      internalID: 4796063599801480469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_32
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 84
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d784fb77ecec3d790800000000000000
+      internalID: -7506428767728875395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_33
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 84
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1242bd8feae7ea020800000000000000
+      internalID: 2354958945125868577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_34
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 84
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc5cc590e70ee7e0800000000000000
+      internalID: -1734440145323795269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_35
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac665919b5b3ea50800000000000000
+      internalID: 6549278089725504677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b08b5168402de70800000000000000
+      internalID: 9138371567824669530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_37
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ccfb5e5ccd887d0800000000000000
+      internalID: -2915838016201175948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_38
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bc281cf66da8570800000000000000
+      internalID: 8469817824699927371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_39
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9add6046be2f2c2b0800000000000000
+      internalID: -5565619096667103831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_40
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7682e208d5fbff3f0800000000000000
+      internalID: -864762195128473497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_41
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ac020acc7e06ff0800000000000000
+      internalID: -44781130227856746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_42
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c591a7bef692d70800000000000000
+      internalID: 9018862785942608990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_43
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081300fd48681c370800000000000000
+      internalID: 8341095890102006144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_44
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6c422f3eb1a40b0800000000000000
+      internalID: -5743747708923623751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_45
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1022a0ccb7f86fdf0800000000000000
+      internalID: -146772175975996927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_46
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae1592fe7088ca60800000000000000
+      internalID: 7694541246086586018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_47
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de53a161daad2460800000000000000
+      internalID: 7218613594007756502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_48
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3221886596f62810800000000000000
+      internalID: 1740349427589128762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_49
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 67
+        width: 8
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50445140b074b5670800000000000000
+      internalID: 8528488431994881029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_50
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 67
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2442cf68f8735f620800000000000000
+      internalID: 2807211032319894594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_51
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 58
+        width: 8
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7a0ca3866d1e2f0800000000000000
+      internalID: -945238703620446224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_52
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 58
+        width: 8
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28cd08976c4c2980800000000000000
+      internalID: -8562384783721773011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_53
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 58
+        width: 8
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340ad79d1517648f0800000000000000
+      internalID: -556632907578499005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_54
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 58
+        width: 8
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694e5902c94cabc10800000000000000
+      internalID: 2070183153570800790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_55
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 58
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2aca52255171ebe0800000000000000
+      internalID: -1449752994574054866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_56
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 58
+        width: 8
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f649a4abc26fbf10800000000000000
+      internalID: 2287655762507941621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_57
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 58
+        width: 7
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350072d40379022a0800000000000000
+      internalID: -6764240406601858989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_58
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 58
+        width: 32
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914ace865acf1f9b0800000000000000
+      internalID: -5047975919945472999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_59
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 55
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0034405bc68c41860800000000000000
+      internalID: 7499839648697697024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_60
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 55
+        width: 6
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa6e7300dce51730800000000000000
+      internalID: 3969339024752929530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_61
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 55
+        width: 6
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef68be12a0160b9e0800000000000000
+      internalID: -1607678370824616194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_62
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 55
+        width: 6
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a309b83341566860800000000000000
+      internalID: 7522789576725300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_63
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 55
+        width: 6
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592959995aa1d2020800000000000000
+      internalID: 2318538681714315925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_64
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 55
+        width: 6
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88be78c05cfac110800000000000000
+      internalID: 1282114467831658637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_65
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 36
+        width: 16
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0904a6abde43a4360800000000000000
+      internalID: 7154589153670873232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_66
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 37
+        width: 8
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a601b4b590d1efce0800000000000000
+      internalID: -1369625310650494870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_67
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 36
+        width: 14
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e5ad149ba57f840800000000000000
+      internalID: 5257770841698623020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_68
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 36
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc7d70e4fce55010800000000000000
+      internalID: 1177107414109748402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_69
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 36
+        width: 16
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c118bb50067eddc30800000000000000
+      internalID: 4385916011727782172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_70
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 38
+        width: 16
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88639ef34337f0600800000000000000
+      internalID: 436694357125969544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Items & Objects_71
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1
+        width: 224
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfbf7d2b2d0542e0800000000000000
+      internalID: -2142291568646701128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 003abe7fa735cd949ba3b48f55e0881a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Brazier1: 3189258443133216705
+      Brazier2: -3493079569947192432
+      Candle1: 580705779589767937
+      Candle2: -6637148753764840521
+      HeartItem: 5802596390416010120
+      MoneyBagItem: -6353328189923320225
+      NES - Castlevania - Miscellaneous - Items & Objects_0: -2226380381169595552
+      NES - Castlevania - Miscellaneous - Items & Objects_1: -7428528333482701458
+      NES - Castlevania - Miscellaneous - Items & Objects_12: 7035725313874535520
+      NES - Castlevania - Miscellaneous - Items & Objects_13: 603361257987160926
+      NES - Castlevania - Miscellaneous - Items & Objects_14: -5910039601542960592
+      NES - Castlevania - Miscellaneous - Items & Objects_15: -2627288995300854007
+      NES - Castlevania - Miscellaneous - Items & Objects_16: 2297928309397080532
+      NES - Castlevania - Miscellaneous - Items & Objects_17: 6604694480135184587
+      NES - Castlevania - Miscellaneous - Items & Objects_18: 3085307252720252586
+      NES - Castlevania - Miscellaneous - Items & Objects_19: 6653632164687703966
+      NES - Castlevania - Miscellaneous - Items & Objects_20: 7563074553796671694
+      NES - Castlevania - Miscellaneous - Items & Objects_21: -792091857192056948
+      NES - Castlevania - Miscellaneous - Items & Objects_22: 4315877641500645025
+      NES - Castlevania - Miscellaneous - Items & Objects_24: -8156267132686837447
+      NES - Castlevania - Miscellaneous - Items & Objects_26: -2035494245710062652
+      NES - Castlevania - Miscellaneous - Items & Objects_27: -7918542818316798296
+      NES - Castlevania - Miscellaneous - Items & Objects_28: 5273219630348411185
+      NES - Castlevania - Miscellaneous - Items & Objects_29: -7870795804868598379
+      NES - Castlevania - Miscellaneous - Items & Objects_30: 4756738240587522207
+      NES - Castlevania - Miscellaneous - Items & Objects_31: 4796063599801480469
+      NES - Castlevania - Miscellaneous - Items & Objects_32: -7506428767728875395
+      NES - Castlevania - Miscellaneous - Items & Objects_33: 2354958945125868577
+      NES - Castlevania - Miscellaneous - Items & Objects_34: -1734440145323795269
+      NES - Castlevania - Miscellaneous - Items & Objects_35: 6549278089725504677
+      NES - Castlevania - Miscellaneous - Items & Objects_36: 9138371567824669530
+      NES - Castlevania - Miscellaneous - Items & Objects_37: -2915838016201175948
+      NES - Castlevania - Miscellaneous - Items & Objects_38: 8469817824699927371
+      NES - Castlevania - Miscellaneous - Items & Objects_39: -5565619096667103831
+      NES - Castlevania - Miscellaneous - Items & Objects_4: -4512209968491649056
+      NES - Castlevania - Miscellaneous - Items & Objects_40: -864762195128473497
+      NES - Castlevania - Miscellaneous - Items & Objects_41: -44781130227856746
+      NES - Castlevania - Miscellaneous - Items & Objects_42: 9018862785942608990
+      NES - Castlevania - Miscellaneous - Items & Objects_43: 8341095890102006144
+      NES - Castlevania - Miscellaneous - Items & Objects_44: -5743747708923623751
+      NES - Castlevania - Miscellaneous - Items & Objects_45: -146772175975996927
+      NES - Castlevania - Miscellaneous - Items & Objects_46: 7694541246086586018
+      NES - Castlevania - Miscellaneous - Items & Objects_47: 7218613594007756502
+      NES - Castlevania - Miscellaneous - Items & Objects_48: 1740349427589128762
+      NES - Castlevania - Miscellaneous - Items & Objects_49: 8528488431994881029
+      NES - Castlevania - Miscellaneous - Items & Objects_5: -7075496508862307438
+      NES - Castlevania - Miscellaneous - Items & Objects_50: 2807211032319894594
+      NES - Castlevania - Miscellaneous - Items & Objects_51: -945238703620446224
+      NES - Castlevania - Miscellaneous - Items & Objects_52: -8562384783721773011
+      NES - Castlevania - Miscellaneous - Items & Objects_53: -556632907578499005
+      NES - Castlevania - Miscellaneous - Items & Objects_54: 2070183153570800790
+      NES - Castlevania - Miscellaneous - Items & Objects_55: -1449752994574054866
+      NES - Castlevania - Miscellaneous - Items & Objects_56: 2287655762507941621
+      NES - Castlevania - Miscellaneous - Items & Objects_57: -6764240406601858989
+      NES - Castlevania - Miscellaneous - Items & Objects_58: -5047975919945472999
+      NES - Castlevania - Miscellaneous - Items & Objects_59: 7499839648697697024
+      NES - Castlevania - Miscellaneous - Items & Objects_60: 3969339024752929530
+      NES - Castlevania - Miscellaneous - Items & Objects_61: -1607678370824616194
+      NES - Castlevania - Miscellaneous - Items & Objects_62: 7522789576725300128
+      NES - Castlevania - Miscellaneous - Items & Objects_63: 2318538681714315925
+      NES - Castlevania - Miscellaneous - Items & Objects_64: 1282114467831658637
+      NES - Castlevania - Miscellaneous - Items & Objects_65: 7154589153670873232
+      NES - Castlevania - Miscellaneous - Items & Objects_66: -1369625310650494870
+      NES - Castlevania - Miscellaneous - Items & Objects_67: 5257770841698623020
+      NES - Castlevania - Miscellaneous - Items & Objects_68: 1177107414109748402
+      NES - Castlevania - Miscellaneous - Items & Objects_69: 4385916011727782172
+      NES - Castlevania - Miscellaneous - Items & Objects_7: 7207370706939007511
+      NES - Castlevania - Miscellaneous - Items & Objects_70: 436694357125969544
+      NES - Castlevania - Miscellaneous - Items & Objects_71: -2142291568646701128
+      PorkChopItem: -312338303566690434
+      SpeedItem: -5233724979009421737
+      StageOrb: -7216139471127275659
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -8,19 +8,20 @@ public class BatEnemy : MonoBehaviour
     public int contactDamage = 2;
     public float flySpeed = 3.5f;
     public float waveFrequency = 4f;
-    public float waveAmplitude = 1.2f;
+    public float waveAmplitude = 0.6f;
     public int scoreValue = 200;
-    public float activationDistance = 18f;
+    public float activationDistance = 12f;
 
     private float startY;
     private float timer;
     private Transform player;
-    private int flyDirection = -1; 
+    private int flyDirection = -1;
+    private bool hasActivated = false;
 
     void Start()
     {
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
-        rb.bodyType = RigidbodyType2D.Kinematic; 
+        rb.bodyType = RigidbodyType2D.Kinematic;
 
         startY = transform.position.y;
 
@@ -32,14 +33,28 @@ public class BatEnemy : MonoBehaviour
     {
         if (player == null) return;
 
-   
-        if (Mathf.Abs(player.position.x - transform.position.x) > activationDistance) return;
+        if (!hasActivated)
+        {
+            if (Mathf.Abs(player.position.x - transform.position.x) <= activationDistance)
+            {
+                hasActivated = true;
+            }
+            else
+            {
+                return;
+            }
+        }
 
         timer += Time.deltaTime;
         float newX = transform.position.x + (flyDirection * flySpeed * Time.deltaTime);
         float newY = startY + Mathf.Sin(timer * waveFrequency) * waveAmplitude;
 
         transform.position = new Vector3(newX, newY, transform.position.z);
+
+        if (transform.position.x < player.position.x - 16f)
+        {
+            Destroy(gameObject);
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -49,8 +64,7 @@ public class BatEnemy : MonoBehaviour
             health -= 1;
             if (health <= 0)
             {
-                PlayerController pc = Object.FindAnyObjectByType<PlayerController>();
-                if (pc != null) pc.score += scoreValue;
+                if (GameManager.Instance != null) GameManager.Instance.AddScore(scoreValue);
                 Destroy(gameObject);
             }
         }
