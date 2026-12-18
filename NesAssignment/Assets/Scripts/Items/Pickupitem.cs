@@ -10,30 +10,15 @@ public class PickupItem : MonoBehaviour
         SpeedBoost
     }
 
-    [Header("Pickup Settings")]
+    #region Tunable Parameters
+    [Header("Pickup Item Settings")]
     public ItemType itemType = ItemType.Score;
-    public int amount = 100; 
-
-    [Header("Optional Bobbing Effect")]
-    public bool bobInPlace = true;
-    public float bobSpeed = 3f;
-    public float bobHeight = 0.12f;
-
-    private Vector3 startPos;
+    public int amount = 100;
+    #endregion
 
     void Start()
     {
-        startPos = transform.position;
         GetComponent<BoxCollider2D>().isTrigger = true;
-    }
-
-    void Update()
-    {
-        if (bobInPlace)
-        {
-            float newY = startPos.y + Mathf.Sin(Time.time * bobSpeed) * bobHeight;
-            transform.position = new Vector3(startPos.x, newY, startPos.z);
-        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -58,6 +43,8 @@ public class PickupItem : MonoBehaviour
                 player.SpeedPowerup();
                 break;
         }
+
+        if (AudioManager.Instance != null) AudioManager.Instance.PlaySFX(AudioManager.Instance.pickupSFX);
 
         Destroy(gameObject);
     }

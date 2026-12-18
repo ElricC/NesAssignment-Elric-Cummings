@@ -3,8 +3,9 @@ using UnityEngine;
 [RequireComponent(typeof(SpriteRenderer), typeof(BoxCollider2D))]
 public class CandleContainer : MonoBehaviour
 {
-    [Tooltip("Drag one of your Pickup prefabs here")]
+    #region Tunable Parameters
     public GameObject itemToDrop;
+    #endregion
 
     void Start()
     {
@@ -15,10 +16,13 @@ public class CandleContainer : MonoBehaviour
     {
         if (collision.CompareTag("Whip"))
         {
+            if (AudioManager.Instance != null) AudioManager.Instance.PlaySFX(AudioManager.Instance.enemyHitSFX);
+
             if (itemToDrop != null)
             {
                 Instantiate(itemToDrop, transform.position, Quaternion.identity);
             }
+
             Destroy(gameObject);
         }
     }

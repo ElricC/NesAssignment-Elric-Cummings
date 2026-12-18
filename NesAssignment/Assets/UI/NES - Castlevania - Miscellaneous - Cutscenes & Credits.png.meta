@@ -105,12 +105,12 @@ TextureImporter:
       name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1039
-        height: 1128
+        x: 1
+        y: 935
+        width: 256
+        height: 176
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -123,11 +123,1243 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 887
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69da2cd52bb26b24a85310970b8e7a6e
+      internalID: -564786802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_2
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1055
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e643b53dd7d68734a80d4bca475e4932
+      internalID: 836570965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_3
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1055
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2be1591d96d944093802347547e84c
+      internalID: 25295335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_4
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1055
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 382c5eb1191025246acd6885e58cdbe5
+      internalID: 52444646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_5
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1055
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8cdddbe3849054ea3227622db75e6b
+      internalID: -1639090982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_6
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 982
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86538ac59896af64ebe75c607b59209c
+      internalID: -1898763936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_7
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 982
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d47e82930ee6e44815344d6fd75495
+      internalID: 1275160067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_8
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 982
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 306aac36fec1f1145b530ccf4994acf6
+      internalID: -1363159699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_9
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 982
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a654342d3ef25774ea6d304c0808d214
+      internalID: -2139363257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 918
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b67757b48c8f0b4a9ebafaf51ea9844
+      internalID: -717845604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_11
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 918
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e816335063d0774fa985c56bf020501
+      internalID: 518179636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 918
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec669a7c0c78b14408228bcadd05f4f2
+      internalID: 504904827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_13
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 909
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68fddc90b807f81469bd8417a439ee66
+      internalID: 1506603873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_14
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 909
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff76e415eef8b4a4ba51b9c7f0556a9e
+      internalID: 457116581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_15
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 909
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df134a524cbac0409df93f00a72d94a
+      internalID: 552874834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_16
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 909
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c178a52298beb45afe935d73c9613b
+      internalID: 469429303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 256
+        height: 912
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2682ca4c395309438338c0e29f8dd63
+      internalID: 993431682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CreditsBackDrop
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 646
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d3e0c84b14e18347a22b321df5289ac
+      internalID: -393999268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_19
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 836
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7604225aeaa1b8498a0e7025e290293
+      internalID: -1280084509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_20
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 836
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538dd4ae118e0fe4f843beab148baad0
+      internalID: -342809694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_21
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 836
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24ffabd3a821fcb4781071be65cce7fb
+      internalID: 457916413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_22
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 836
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32e0d4b71f26e914aa852ed4110abc74
+      internalID: -1137971819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_23
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 763
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b97f4acfe245104799c15fe86f58eea
+      internalID: 541059012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_24
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 763
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f841c7693ffdd5489885c92d294ef99
+      internalID: 1257574272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_25
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 763
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3085df38e35222042a0d0e527af81398
+      internalID: -140333156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_26
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 763
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a9530f7a001d146ab9aee1ba78606b
+      internalID: 2072664888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_27
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 690
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd394c726f87cc4e8d57e7698d5b556
+      internalID: 192125637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_28
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 690
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 621d11f310c236e46b881697974c214b
+      internalID: -28524056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_29
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 690
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6351f2b923d9d144810089a6c2779a5
+      internalID: 1716559378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_30
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 690
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c925f0b0ddb62c24ab7bf1d247aa139a
+      internalID: 300343407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CreditsBackDrop2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 405
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a67c4e65a7e5ac46ba1ea3c818be437
+      internalID: -1147747309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_32
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 617
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc4a37feb01013442ba36c5a0ab6fbf5
+      internalID: 674692910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_33
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 617
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 953fd683004bbfb45bb44d73621b53a0
+      internalID: -475489342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_34
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 617
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c3a692a863b2045b4cf2d13b0846f4
+      internalID: -2068628450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_35
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 617
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f6c55ea199f3c439dbfbf5e7a23639
+      internalID: 162013241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_36
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 544
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa18d6c914c042a469c8c9a75fcfd715
+      internalID: 1654640841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_37
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 544
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f0353f02420cf4ba1bd20f5b2cab0c
+      internalID: -539138531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_38
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 544
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4581fb4ccac6846a32e268a74e289d
+      internalID: -1946070032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_39
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 544
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1f227e30d4ef54e9770bcf11ff16f8
+      internalID: 1267209762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_40
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 471
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06548dcddb6bd0d41b2fb1176ac2e08c
+      internalID: -626319538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_41
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 471
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a22f2c4e0670bf4582b5bdbef065e68
+      internalID: -1341080468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_42
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 471
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f573fdb72b86534c9602032437df408
+      internalID: -26452853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_43
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 471
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71dfb0c846550944eba1dcc4bc12008f
+      internalID: -2112118574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_44
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 336
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28caff913eb6bec47bc5f6b254b652f0
+      internalID: -1119440977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_45
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 398
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7df513f725ba3c40953c26c6cd4c266
+      internalID: 1358229122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_46
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 398
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5afb8148c67082942aa5d9812f5fdb8f
+      internalID: 699620349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_47
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 398
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f41763ab42dae4d9b87f3edeb832e3
+      internalID: -1701386261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_48
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 398
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d12a78d6ce853498ff287f90eb4252
+      internalID: 1039874014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_49
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 325
+        width: 128
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b64aa77ea1d37e419b66427d7ff9e8e
+      internalID: 1057863995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_50
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 176
+        width: 384
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 460ebd51247518f45bbe3e17b7448dc5
+      internalID: 1279674900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_51
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 159
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c03e5072c0811a34e8da250b9c932879
+      internalID: -146891633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_52
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee3c41e153b425a43b8868d7776e3b96
+      internalID: 232766739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_53
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f386731d70ddaef49a9ed15e91c1094f
+      internalID: 1254086832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_54
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dcdd1ac77c9f9f488ca9ce9adbe2afc
+      internalID: 1527678665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_55
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbcf1e4359a0374c94dc5a283a699cf
+      internalID: -1688411340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Castlevania - Miscellaneous - Cutscenes & Credits_56
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1
+        width: 224
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1099c11f851d5274bb0302b96c80a0dc
+      internalID: 220029732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6b9c50cc953685a4bbbdfd1094bb3957
     internalID: 0
     vertices: []
     indices: 
@@ -135,9 +1367,67 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      CreditsBackDrop: -393999268
+      CreditsBackDrop2: -1147747309
       NES - Castlevania - Miscellaneous - Cutscenes & Credits_0: -324590693157084322
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_1: -564786802
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_10: -717845604
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_11: 518179636
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_12: 504904827
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_13: 1506603873
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_14: 457116581
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_15: 552874834
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_16: 469429303
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_17: 993431682
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_19: -1280084509
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_2: 836570965
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_20: -342809694
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_21: 457916413
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_22: -1137971819
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_23: 541059012
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_24: 1257574272
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_25: -140333156
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_26: 2072664888
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_27: 192125637
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_28: -28524056
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_29: 1716559378
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_3: 25295335
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_30: 300343407
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_32: 674692910
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_33: -475489342
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_34: -2068628450
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_35: 162013241
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_36: 1654640841
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_37: -539138531
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_38: -1946070032
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_39: 1267209762
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_4: 52444646
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_40: -626319538
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_41: -1341080468
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_42: -26452853
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_43: -2112118574
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_44: -1119440977
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_45: 1358229122
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_46: 699620349
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_47: -1701386261
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_48: 1039874014
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_49: 1057863995
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_5: -1639090982
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_50: 1279674900
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_51: -146891633
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_52: 232766739
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_53: 1254086832
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_54: 1527678665
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_55: -1688411340
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_56: 220029732
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_6: -1898763936
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_7: 1275160067
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_8: -1363159699
+      NES - Castlevania - Miscellaneous - Cutscenes & Credits_9: -2139363257
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

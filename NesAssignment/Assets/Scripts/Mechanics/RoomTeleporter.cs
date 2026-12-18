@@ -2,17 +2,19 @@ using UnityEngine;
 
 public class RoomTeleporter : MonoBehaviour
 {
+    #region Tunable Parameters
     [Header("Destination")]
     public Transform targetSpawnPoint;
 
     [Header("Trigger Mode")]
-    [Tooltip("Check this for stairs where the player must press Up or Down. Leave unchecked for doors.")]
     public bool requireVerticalInput = false;
-    [Tooltip("-1 for Down (descending stairs), 1 for Up (ascending stairs)")]
     public int requiredDirection = -1;
+    #endregion
 
+    #region Properties & State
     private bool playerInZone = false;
     private GameObject player;
+    #endregion
 
     private void OnTriggerEnter2D(Collider2D other)
     {

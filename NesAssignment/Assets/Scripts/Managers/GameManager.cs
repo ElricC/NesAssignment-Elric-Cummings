@@ -6,6 +6,7 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
 
+    #region Tunable Parameters
     [Header("Scene Names")]
     public string titleSceneName = "TitleScene";
     public string gameSceneName = "GameScene";
@@ -23,9 +24,13 @@ public class GameManager : MonoBehaviour
     public UnityEvent<int> OnLivesChanged = new UnityEvent<int>();
     public UnityEvent<int> OnScoreChanged = new UnityEvent<int>();
     public UnityEvent<int> OnHealthChanged = new UnityEvent<int>();
+    #endregion
 
-    private Transform currentRespawnPoint;
+    #region Properties & State
+    private Vector3 savedCheckpointPos;
+    private bool hasCheckpoint = false;
     private PlayerController player;
+    #endregion
 
     void Awake()
     {
@@ -49,17 +54,23 @@ public class GameManager : MonoBehaviour
 
         if (scene.name == titleSceneName)
         {
+            hasCheckpoint = false;
             if (AudioManager.Instance != null)
+            {
                 AudioManager.Instance.PlayMusic(AudioManager.Instance.titleMusic);
+            }
         }
         else if (scene.name == gameSceneName)
         {
             player = Object.FindAnyObjectByType<PlayerController>();
             if (player != null)
             {
-                GameObject startSpawn = new GameObject("InitialSpawnPoint");
-                startSpawn.transform.position = player.transform.position;
-                currentRespawnPoint = startSpawn.transform;
+                if (hasCheckpoint)
+                {
+                    player.transform.position = savedCheckpointPos;
+                    CameraFollow cam = Object.FindAnyObjectByType<CameraFollow>();
+                    if (cam != null) cam.MoveToPlayer();
+                }
 
                 maxHealth = player.maxHealth;
                 health = player.health;
@@ -69,12 +80,16 @@ public class GameManager : MonoBehaviour
             UpdateHUD();
 
             if (AudioManager.Instance != null)
+            {
                 AudioManager.Instance.PlayMusic(AudioManager.Instance.gameplayMusic);
+            }
         }
         else if (scene.name == gameOverSceneName || scene.name == creditsSceneName)
         {
             if (AudioManager.Instance != null)
+            {
                 AudioManager.Instance.PlayMusic(AudioManager.Instance.gameOverCreditsMusic);
+            }
         }
     }
 
@@ -83,11 +98,13 @@ public class GameManager : MonoBehaviour
         lives = startingLives;
         score = 0;
         health = maxHealth;
+        hasCheckpoint = false;
         SceneManager.LoadScene(gameSceneName);
     }
 
     public void TriggerStageClear()
     {
+        hasCheckpoint = false;
         SceneManager.LoadScene(creditsSceneName);
     }
 
@@ -98,43 +115,38 @@ public class GameManager : MonoBehaviour
         OnScoreChanged.Invoke(score);
     }
 
-    public void SetCheckpoint(Transform newSpawnPoint)
+    public void SetCheckpoint(Vector3 newSpawnPos)
     {
-        currentRespawnPoint = newSpawnPoint;
+        savedCheckpointPos = newSpawnPos;
+        hasCheckpoint = true;
     }
 
     public void OnPlayerDeath()
     {
         lives--;
-        OnLivesChanged.Invoke(lives);
+        health = 0;
 
         if (lives <= 0)
         {
+            hasCheckpoint = false;
             SceneManager.LoadScene(gameOverSceneName);
         }
-        else if (player != null && currentRespawnPoint != null)
+        else
         {
-            player.health = player.maxHealth;
-            health = player.health;
-            player.transform.position = currentRespawnPoint.position;
-
-            Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
-            if (rb != null) rb.linearVelocity = Vector2.zero;
-
-            CameraFollow cam = Object.FindAnyObjectByType<CameraFollow>();
-            if (cam != null) cam.MoveToPlayer();
-
-            UpdateHUD();
+            SceneManager.LoadScene(gameSceneName);
         }
     }
 
     public void UpdateHUD()
     {
+        if (player == null) player = Object.FindAnyObjectByType<PlayerController>();
+
         if (player != null)
         {
             health = Mathf.Max(0, player.health);
             maxHealth = player.maxHealth;
         }
+
         OnLivesChanged.Invoke(lives);
         OnScoreChanged.Invoke(score);
         OnHealthChanged.Invoke(health);

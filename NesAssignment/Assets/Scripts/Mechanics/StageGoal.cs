@@ -3,9 +3,14 @@ using UnityEngine;
 [RequireComponent(typeof(SpriteRenderer), typeof(BoxCollider2D))]
 public class StageGoal : MonoBehaviour
 {
+    #region Tunable Parameters
     public float bobSpeed = 3f;
     public float bobHeight = 0.15f;
+    #endregion
+
+    #region Properties & State
     private Vector3 startPos;
+    #endregion
 
     void Start()
     {

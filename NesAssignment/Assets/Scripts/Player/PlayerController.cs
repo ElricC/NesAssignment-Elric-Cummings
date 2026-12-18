@@ -10,6 +10,7 @@ public class PlayerController : MonoBehaviour
     private BoxCollider2D bc;
     private SpriteRenderer sr;
     private Animator anim;
+    private float walkAnimTimer = 0f;
     #endregion
 
     #region Tunable Parameters
@@ -19,7 +20,7 @@ public class PlayerController : MonoBehaviour
     public float normalGravityScale = 3.0f;
     public LayerMask groundLayer;
 
-    [Header("Whip Combat")]
+    [Header("Whip")]
     public GameObject whipHitbox;
     public float whipActiveDelay = 0.20f;
     public float whipActiveDuration = 0.20f;
@@ -117,10 +118,20 @@ public class PlayerController : MonoBehaviour
             whipCoroutine = StartCoroutine(WhipAttackCoroutine());
         }
 
+        if (Mathf.Abs(moveX) > 0.01f)
+        {
+            walkAnimTimer = 0.12f;
+        }
+        else if (walkAnimTimer > 0f)
+        {
+            walkAnimTimer -= Time.deltaTime;
+        }
+
+        float walkSpeed = (Mathf.Abs(moveX) > 0.01f || walkAnimTimer > 0f) ? 1f : 0f;
+
         anim.SetBool("isGrounded", isGrounded);
         anim.SetBool("isAttacking", isAttacking);
-        anim.SetFloat("moveX", Mathf.Abs(moveX));
-        anim.SetFloat("YVel", rb.linearVelocity.y);
+        anim.SetFloat("moveX", walkSpeed);
     }
 
     void CheckGround()
@@ -134,6 +145,7 @@ public class PlayerController : MonoBehaviour
     {
         isAttacking = true;
         anim.SetTrigger("attack");
+        if (AudioManager.Instance != null) AudioManager.Instance.PlaySFX(AudioManager.Instance.whipSFX);
 
         yield return new WaitForSeconds(whipActiveDelay);
         if (whipHitbox != null) whipHitbox.SetActive(true);
@@ -150,6 +162,7 @@ public class PlayerController : MonoBehaviour
         if (isInvulnerable) return;
 
         health = Mathf.Clamp(health - damage, 0, maxHealth);
+        if (AudioManager.Instance != null) AudioManager.Instance.PlaySFX(AudioManager.Instance.playerHurtSFX);
         if (GameManager.Instance != null) GameManager.Instance.UpdateHUD();
 
         if (health <= 0)

@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5980128919814726587}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: WallCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 6487353219248580982}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.6, y: 0.9, z: 0}
+  m_LocalPosition: {x: -0.45, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -46,7 +46,7 @@ GameObject:
   - component: {fileID: 1445097990944000825}
   - component: {fileID: 7560018610348708644}
   - component: {fileID: 8169746099779111196}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Zombie
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -115,9 +115,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingLayerID: -1692908111
+  m_SortingLayer: 4
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -887238100897799045, guid: 64e60635ff6d9a948bc529e49601b0bc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -219,15 +219,16 @@ MonoBehaviour:
   contactDamage: 2
   moveSpeed: 2.5
   scoreValue: 100
+  activationDistance: 10
   groundLayer:
     serializedVersion: 2
-    m_Bits: 8
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  wallCheck: {fileID: 5980128919814726587}
-  ledgeCheck: {fileID: 1597655978669944800}
-  checkDistance: 0.3
+    m_Bits: 72
+  possibleDrops:
+  - {fileID: 2187908688497723432, guid: 7c5f142819beebf4facdfcb9981d6d59, type: 3}
+  - {fileID: 4912647785606065238, guid: e9f6e17aee837c9478aaec06bcc1deef, type: 3}
+  dropChance: 0.25
+  wallCheckDistance: 0.15
+  ledgeCheckDistance: 0.35
 --- !u!61 &7560018610348708644
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -305,7 +306,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1597655978669944800}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: LedgeCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -321,7 +322,7 @@ Transform:
   m_GameObject: {fileID: 8058034248496623649}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.592, y: -1, z: 0}
+  m_LocalPosition: {x: -45, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

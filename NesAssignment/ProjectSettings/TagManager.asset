@@ -14,7 +14,7 @@ TagManager:
   - Water
   - UI
   - Wall
-  - 
+  - Enemy
   - 
   - 
   - 
@@ -42,6 +42,21 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3635942053
+    locked: 0
+  - name: Candles/Braziers
+    uniqueID: 2780707257
+    locked: 0
+  - name: Pickups/StageOrb
+    uniqueID: 32019505
+    locked: 0
+  - name: Enemies
+    uniqueID: 2602059185
+    locked: 0
+  - name: Player
+    uniqueID: 1259974151
     locked: 0
   m_RenderingLayers:
   - Default

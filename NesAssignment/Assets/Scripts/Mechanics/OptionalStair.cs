@@ -4,17 +4,22 @@ using UnityEngine;
 [RequireComponent(typeof(EdgeCollider2D))]
 public class OptionalStair : MonoBehaviour
 {
+    #region Component References
     private EdgeCollider2D stairCollider;
-    private Bounds activeBounds;
-    private Bounds exitBounds;
     private Transform player;
     private Collider2D playerCollider;
+    #endregion
+
+    #region Properties & State
+    private Bounds activeBounds;
+    private Bounds exitBounds;
+    private bool isDropping = false;
+    #endregion
 
     void Start()
     {
         stairCollider = GetComponent<EdgeCollider2D>();
 
-       
         activeBounds = stairCollider.bounds;
         activeBounds.Expand(new Vector3(2.0f, 2.5f, 0f));
 
@@ -38,18 +43,15 @@ public class OptionalStair : MonoBehaviour
         float vertical = Input.GetAxisRaw("Vertical");
         Vector3 footPos = new Vector3(playerCollider.bounds.center.x, playerCollider.bounds.min.y, 0f);
 
-       
         if (vertical > 0 && activeBounds.Contains(footPos))
         {
             stairCollider.enabled = true;
         }
-    
         else if (vertical < 0 && activeBounds.Contains(footPos))
         {
             stairCollider.enabled = true;
-            StartCoroutine(DropThroughTopPlatform());
+            if (!isDropping) StartCoroutine(DropThroughTopPlatform());
         }
-      
         else if (!exitBounds.Contains(footPos))
         {
             stairCollider.enabled = false;
@@ -58,7 +60,8 @@ public class OptionalStair : MonoBehaviour
 
     IEnumerator DropThroughTopPlatform()
     {
-        
+        isDropping = true;
+
         Vector2 footCheckPos = new Vector2(playerCollider.bounds.center.x, playerCollider.bounds.min.y);
         Vector2 footCheckSize = new Vector2(playerCollider.bounds.size.x * 1.2f, 0.5f);
 
@@ -70,8 +73,10 @@ public class OptionalStair : MonoBehaviour
                 Physics2D.IgnoreCollision(playerCollider, hit, true);
                 yield return new WaitForSeconds(0.4f);
                 Physics2D.IgnoreCollision(playerCollider, hit, false);
-                yield break;
+                break;
             }
         }
+
+        isDropping = false;
     }
 }

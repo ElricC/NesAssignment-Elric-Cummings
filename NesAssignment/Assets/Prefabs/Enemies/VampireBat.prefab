@@ -81,9 +81,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingLayerID: -1692908111
+  m_SortingLayer: 4
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8671197348735152998, guid: 64e60635ff6d9a948bc529e49601b0bc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -185,9 +185,13 @@ MonoBehaviour:
   contactDamage: 2
   flySpeed: 3.5
   waveFrequency: 4
-  waveAmplitude: 1.2
+  waveAmplitude: 0.6
   scoreValue: 200
   activationDistance: 18
+  possibleDrops:
+  - {fileID: 2187908688497723432, guid: 7c5f142819beebf4facdfcb9981d6d59, type: 3}
+  - {fileID: 4912647785606065238, guid: e9f6e17aee837c9478aaec06bcc1deef, type: 3}
+  dropChance: 0.25
 --- !u!95 &896925503507507875
 Animator:
   serializedVersion: 7

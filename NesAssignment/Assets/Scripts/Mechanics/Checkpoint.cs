@@ -3,7 +3,9 @@ using UnityEngine;
 [RequireComponent(typeof(BoxCollider2D))]
 public class Checkpoint : MonoBehaviour
 {
+    #region Properties & State
     private bool activated = false;
+    #endregion
 
     void Start()
     {
@@ -17,7 +19,7 @@ public class Checkpoint : MonoBehaviour
             activated = true;
             if (GameManager.Instance != null)
             {
-                GameManager.Instance.SetCheckpoint(transform);
+                GameManager.Instance.SetCheckpoint(transform.position);
             }
         }
     }
